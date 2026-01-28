@@ -1,0 +1,1954 @@
+{
+  "source": "https://fobos.net.ua",
+  "categories": [
+    {
+      "name": "Зброя та самозахист",
+      "slug": "oruzie-i-samozasita",
+      "url": "/uk/catalog/oruzie-i-samozasita",
+      "children": [
+        {
+          "name": "Вогнепальна зброя",
+          "slug": "ognestrel-noe-oruzie",
+          "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie",
+          "children": [
+            {
+              "name": "Гладкоствольна зброя",
+              "slug": "gladkostvol-noe-oruzie",
+              "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/gladkostvol-noe-oruzie",
+              "children": [
+                {
+                  "name": "Одноствольне переломне",
+                  "slug": "odnostvol-noe-perelomnoe",
+                  "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/gladkostvol-noe-oruzie/odnostvol-noe-perelomnoe"
+                },
+                {
+                  "name": "Двохствольні переломні",
+                  "slug": "dvuhstvol-nye-perelomnye",
+                  "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/gladkostvol-noe-oruzie/dvuhstvol-nye-perelomnye"
+                },
+                {
+                  "name": "Гладкоствольна напівавтоматична",
+                  "slug": "gladkostvol-noe-poluavtomaticeskoe",
+                  "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/gladkostvol-noe-oruzie/gladkostvol-noe-poluavtomaticeskoe"
+                },
+                {
+                  "name": "Помпова зброя",
+                  "slug": "pompovoe-oruzie",
+                  "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/gladkostvol-noe-oruzie/pompovoe-oruzie"
+                }
+              ]
+            },
+            {
+              "name": "Нарізна зброя",
+              "slug": "nareznoe-oruzie",
+              "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/nareznoe-oruzie",
+              "children": [
+                {
+                  "name": "З поздовжньо-ковзаючим затвором",
+                  "slug": "s-prodol-no-skol-zasim-zatvorom",
+                  "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/nareznoe-oruzie/s-prodol-no-skol-zasim-zatvorom"
+                },
+                {
+                  "name": "Нарізне напівавтоматичне",
+                  "slug": "nareznoe-poluavtomaticeskoe",
+                  "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/nareznoe-oruzie/nareznoe-poluavtomaticeskoe"
+                },
+                {
+                  "name": "Штуцера",
+                  "slug": "stucera",
+                  "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/nareznoe-oruzie/stucera"
+                }
+              ]
+            },
+            {
+              "name": "Змінні стволи",
+              "slug": "smennye-stvoly-2",
+              "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/smennye-stvoly-2"
+            },
+            {
+              "name": "Модульна зброя",
+              "slug": "modul-noe-oruzie",
+              "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/modul-noe-oruzie",
+              "children": [
+                {
+                  "name": "Модульні стволи",
+                  "slug": "modul-nye-stvoly",
+                  "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/modul-noe-oruzie/modul-nye-stvoly"
+                },
+                {
+                  "name": "Модульні ложі і приклади",
+                  "slug": "modul-nye-lozi-i-priklady",
+                  "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/modul-noe-oruzie/modul-nye-lozi-i-priklady"
+                }
+              ]
+            },
+            {
+              "name": "Комбінована зброя",
+              "slug": "kombinirovannoe-oruzie",
+              "url": "/uk/catalog/oruzie-i-samozasita/ognestrel-noe-oruzie/kombinirovannoe-oruzie"
+            }
+          ]
+        },
+        {
+          "name": "Травматична зброя",
+          "slug": "travmaticeskoe-oruzie",
+          "url": "/uk/catalog/oruzie-i-samozasita/travmaticeskoe-oruzie",
+          "children": [
+            {
+              "name": "Травматичні пістолети",
+              "slug": "travmaticeskie-pistolety",
+              "url": "/uk/catalog/oruzie-i-samozasita/travmaticeskoe-oruzie/travmaticeskie-pistolety"
+            },
+            {
+              "name": "Травматичні револьвери",
+              "slug": "travmaticeskie-revol-very",
+              "url": "/uk/catalog/oruzie-i-samozasita/travmaticeskoe-oruzie/travmaticeskie-revol-very"
+            }
+          ]
+        },
+        {
+          "name": "Пневматична зброя",
+          "slug": "pnevmaticeskoe-oruzie-2",
+          "url": "/uk/catalog/oruzie-i-samozasita/pnevmaticeskoe-oruzie-2",
+          "children": [
+            {
+              "name": "Пневматичні гвинтівки",
+              "slug": "pnevmaticeskie-vintovki",
+              "url": "/uk/catalog/oruzie-i-samozasita/pnevmaticeskoe-oruzie-2/pnevmaticeskie-vintovki",
+              "children": [
+                {
+                  "name": "З газовою пружиною",
+                  "slug": "s-gazovoj-pruzinoj",
+                  "url": "/uk/catalog/oruzie-i-samozasita/pnevmaticeskoe-oruzie-2/pnevmaticeskie-vintovki/s-gazovoj-pruzinoj"
+                },
+                {
+                  "name": "Пружинно-поршневі гвинтівки",
+                  "slug": "pruzinno-porsnevye-vintovki",
+                  "url": "/uk/catalog/oruzie-i-samozasita/pnevmaticeskoe-oruzie-2/pnevmaticeskie-vintovki/pruzinno-porsnevye-vintovki"
+                },
+                {
+                  "name": "CO2 гвинтівки",
+                  "slug": "co2-vintovki",
+                  "url": "/uk/catalog/oruzie-i-samozasita/pnevmaticeskoe-oruzie-2/pnevmaticeskie-vintovki/co2-vintovki"
+                },
+                {
+                  "name": "PCP гвинтівки",
+                  "slug": "pcp-vintovki",
+                  "url": "/uk/catalog/oruzie-i-samozasita/pnevmaticeskoe-oruzie-2/pnevmaticeskie-vintovki/pcp-vintovki"
+                }
+              ]
+            },
+            {
+              "name": "Пневматичні пістолети",
+              "slug": "pnevmaticeskie-pistolety",
+              "url": "/uk/catalog/oruzie-i-samozasita/pnevmaticeskoe-oruzie-2/pnevmaticeskie-pistolety",
+              "children": [
+                {
+                  "name": "Пружинно-поршневі пістолети",
+                  "slug": "pruzinno-porsnevye-pistolety",
+                  "url": "/uk/catalog/oruzie-i-samozasita/pnevmaticeskoe-oruzie-2/pnevmaticeskie-pistolety/pruzinno-porsnevye-pistolety"
+                },
+                {
+                  "name": "CO2 пістолети",
+                  "slug": "co2-pistolety",
+                  "url": "/uk/catalog/oruzie-i-samozasita/pnevmaticeskoe-oruzie-2/pnevmaticeskie-pistolety/co2-pistolety"
+                },
+                {
+                  "name": "PCP пістолети",
+                  "slug": "pcp-pistolety",
+                  "url": "/uk/catalog/oruzie-i-samozasita/pnevmaticeskoe-oruzie-2/pnevmaticeskie-pistolety/pcp-pistolety"
+                },
+                {
+                  "name": "Мультикомпресійні пістолети",
+                  "slug": "mul-tikompressionnye-pistolety",
+                  "url": "/uk/catalog/oruzie-i-samozasita/pnevmaticeskoe-oruzie-2/pnevmaticeskie-pistolety/mul-tikompressionnye-pistolety"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Зброя під патрон Флобера",
+          "slug": "oruzie-pod-patron-flobera",
+          "url": "/uk/catalog/oruzie-i-samozasita/oruzie-pod-patron-flobera"
+        },
+        {
+          "name": "Сигнально-шумова зброя",
+          "slug": "signal-no-sumovoe-oruzie",
+          "url": "/uk/catalog/oruzie-i-samozasita/signal-no-sumovoe-oruzie"
+        },
+        {
+          "name": "Метальна зброя",
+          "slug": "metatel-noe-oruzie",
+          "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie",
+          "children": [
+            {
+              "name": "Мисливські арбалети",
+              "slug": "ohotnic-i-arbalety",
+              "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/ohotnic-i-arbalety"
+            },
+            {
+              "name": "Арбалети для спорту",
+              "slug": "arbalety-dla-sporta",
+              "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/arbalety-dla-sporta"
+            },
+            {
+              "name": "Луки",
+              "slug": "luki",
+              "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/luki"
+            },
+            {
+              "name": "Бумеранги",
+              "slug": "bumerangi",
+              "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/bumerangi"
+            },
+            {
+              "name": "Дартс",
+              "slug": "darts",
+              "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/darts",
+              "children": [
+                {
+                  "name": "Дротики для дартса",
+                  "slug": "drotiki-dla-dartsa",
+                  "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/darts/drotiki-dla-dartsa"
+                },
+                {
+                  "name": "Мішень для дартсу",
+                  "slug": "misen-dla-dartsa",
+                  "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/darts/misen-dla-dartsa"
+                }
+              ]
+            },
+            {
+              "name": "Духова зброя",
+              "slug": "duhovoe-oruzie",
+              "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/duhovoe-oruzie",
+              "children": [
+                {
+                  "name": "Духові трубки",
+                  "slug": "duhovye-trubki",
+                  "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/duhovoe-oruzie/duhovye-trubki"
+                },
+                {
+                  "name": "Дротики для духових трубок",
+                  "slug": "drotiki-dla-duhovyh-trubok",
+                  "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/duhovoe-oruzie/drotiki-dla-duhovyh-trubok"
+                }
+              ]
+            },
+            {
+              "name": "Рогатки і кульки",
+              "slug": "rogatki-i-sariki",
+              "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/rogatki-i-sariki",
+              "children": [
+                {
+                  "name": "Рогатки",
+                  "slug": "rogatki",
+                  "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/rogatki-i-sariki/rogatki"
+                },
+                {
+                  "name": "Кульки для рогаток",
+                  "slug": "sariki-dla-rogatok",
+                  "url": "/uk/catalog/oruzie-i-samozasita/metatel-noe-oruzie/rogatki-i-sariki/sariki-dla-rogatok"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Засоби самозахисту",
+          "slug": "sredstva-samozasity",
+          "url": "/uk/catalog/oruzie-i-samozasita/sredstva-samozasity",
+          "children": [
+            {
+              "name": "Газові балончики",
+              "slug": "gazovye-ballonciki",
+              "url": "/uk/catalog/oruzie-i-samozasita/sredstva-samozasity/gazovye-ballonciki"
+            },
+            {
+              "name": "Сигналізації",
+              "slug": "signalizacii",
+              "url": "/uk/catalog/oruzie-i-samozasita/sredstva-samozasity/signalizacii"
+            },
+            {
+              "name": "Біти",
+              "slug": "bity",
+              "url": "/uk/catalog/oruzie-i-samozasita/sredstva-samozasity/bity"
+            },
+            {
+              "name": "Ручки і маркери",
+              "slug": "rucki-i-markery",
+              "url": "/uk/catalog/oruzie-i-samozasita/sredstva-samozasity/rucki-i-markery"
+            },
+            {
+              "name": "Явари",
+              "slug": "avary",
+              "url": "/uk/catalog/oruzie-i-samozasita/sredstva-samozasity/avary"
+            },
+            {
+              "name": "Трості",
+              "slug": "trosti",
+              "url": "/uk/catalog/oruzie-i-samozasita/sredstva-samozasity/trosti"
+            },
+            {
+              "name": "Хлисти",
+              "slug": "hlysty",
+              "url": "/uk/catalog/oruzie-i-samozasita/sredstva-samozasity/hlysty"
+            },
+            {
+              "name": "Зонти",
+              "slug": "zonty",
+              "url": "/uk/catalog/oruzie-i-samozasita/sredstva-samozasity/zonty"
+            },
+            {
+              "name": "Електроотпугівателі собак",
+              "slug": "elektrootpugivateli-sobak",
+              "url": "/uk/catalog/oruzie-i-samozasita/sredstva-samozasity/elektrootpugivateli-sobak"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Комплектуючі до зброї та оптики",
+      "slug": "oruzie-i-komplektuusie",
+      "url": "/uk/catalog/oruzie-i-komplektuusie",
+      "children": [
+        {
+          "name": "Комплектуючі до зброї",
+          "slug": "komplektuusie-k-oruziu",
+          "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu",
+          "children": [
+            {
+              "name": "Змінні стволи",
+              "slug": "smennye-stvoly",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/smennye-stvoly"
+            },
+            {
+              "name": "Приклади і ложі",
+              "slug": "priklady-i-lozi",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/priklady-i-lozi"
+            },
+            {
+              "name": "Щоки на приклад",
+              "slug": "seki-na-priklad",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/seki-na-priklad"
+            },
+            {
+              "name": "Цівки і квадрейли",
+              "slug": "cev-a-i-kvadrejly",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/cev-a-i-kvadrejly"
+            },
+            {
+              "name": "Додаткові рукоятки",
+              "slug": "dopolnitel-nye-rukoatki",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/dopolnitel-nye-rukoatki"
+            },
+            {
+              "name": "Пістолетні рукоятки",
+              "slug": "pistoletnye-rukoatki",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/pistoletnye-rukoatki"
+            },
+            {
+              "name": "Магазини",
+              "slug": "magaziny",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/magaziny"
+            },
+            {
+              "name": "Прицільні пристосування",
+              "slug": "pricel-nye-prisposoblenia",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/pricel-nye-prisposoblenia"
+            },
+            {
+              "name": "Цілевказівники лазерні",
+              "slug": "celeukazateli-lazernye",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/celeukazateli-lazernye"
+            },
+            {
+              "name": "Чоки і подовжувачі стовбура",
+              "slug": "coki-i-udliniteli-stvola",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/coki-i-udliniteli-stvola"
+            },
+            {
+              "name": "Саундмодератори і ДТК",
+              "slug": "saundmoderatory-i-dtk",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/saundmoderatory-i-dtk"
+            },
+            {
+              "name": "Фальшпатрони",
+              "slug": "fal-spatrony",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/fal-spatrony"
+            },
+            {
+              "name": "Сошки",
+              "slug": "soski",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/soski"
+            },
+            {
+              "name": "Антабки",
+              "slug": "antabki",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/antabki"
+            },
+            {
+              "name": "Затильники",
+              "slug": "zatyl-niki",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/zatyl-niki"
+            },
+            {
+              "name": "Запчасті",
+              "slug": "zapcasti",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/zapcasti"
+            },
+            {
+              "name": "Ключі та інструменти",
+              "slug": "kluci-i-instrumenty",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/kluci-i-instrumenty"
+            },
+            {
+              "name": "Інші комплектуючі до зброї",
+              "slug": "procie-komplektuusie-k-oruziu",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-oruziu/procie-komplektuusie-k-oruziu"
+            }
+          ]
+        },
+        {
+          "name": "Комплектуючі до травматичної зброї",
+          "slug": "komplektuusie-k-travmaticeskomu-oruziu",
+          "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-travmaticeskomu-oruziu",
+          "children": [
+            {
+              "name": "Магазини для травматики",
+              "slug": "magaziny-dla-travmatiki",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-travmaticeskomu-oruziu/magaziny-dla-travmatiki"
+            },
+            {
+              "name": "Відвідні пружини",
+              "slug": "vozvratnye-pruziny",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-travmaticeskomu-oruziu/vozvratnye-pruziny"
+            }
+          ]
+        },
+        {
+          "name": "Комплектуючі до пневматичної зброї",
+          "slug": "komplektuusie-k-pnevmaticeskomu-oruziu",
+          "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-pnevmaticeskomu-oruziu",
+          "children": [
+            {
+              "name": "Магазини для пневматики",
+              "slug": "magaziny-dla-pnevmatiki",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-pnevmaticeskomu-oruziu/magaziny-dla-pnevmatiki"
+            },
+            {
+              "name": "Глушники для пневматики",
+              "slug": "glusiteli-dla-pnevmatiki",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-pnevmaticeskomu-oruziu/glusiteli-dla-pnevmatiki"
+            },
+            {
+              "name": "Заправні системи до PCP",
+              "slug": "zapravocnye-sistemy-k-pcp",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-pnevmaticeskomu-oruziu/zapravocnye-sistemy-k-pcp"
+            },
+            {
+              "name": "Балони для пневматики CO2",
+              "slug": "ballony-dla-pnevmatiki-co2",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-pnevmaticeskomu-oruziu/ballony-dla-pnevmatiki-co2"
+            },
+            {
+              "name": "Інші комплектуючі до пневматичної зброї",
+              "slug": "procie-komplektuusie-k-pnevmaticeskomu-oruziu",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-pnevmaticeskomu-oruziu/procie-komplektuusie-k-pnevmaticeskomu-oruziu"
+            }
+          ]
+        },
+        {
+          "name": "Комплектуючі до метальної зброї",
+          "slug": "komplektuusie-k-metatel-nomu-oruziu",
+          "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-metatel-nomu-oruziu",
+          "children": [
+            {
+              "name": "Релізи",
+              "slug": "relizy",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-metatel-nomu-oruziu/relizy"
+            },
+            {
+              "name": "Змінні дуги",
+              "slug": "smennye-dugi",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-metatel-nomu-oruziu/smennye-dugi"
+            },
+            {
+              "name": "Захисне спорядження",
+              "slug": "zasitnoe-snarazenie",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-metatel-nomu-oruziu/zasitnoe-snarazenie"
+            },
+            {
+              "name": "Пип-сайти",
+              "slug": "pip-sajty",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-metatel-nomu-oruziu/pip-sajty"
+            },
+            {
+              "name": "Полочки",
+              "slug": "polocki",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-metatel-nomu-oruziu/polocki"
+            },
+            {
+              "name": "Тятива, шнури, гумки",
+              "slug": "tetiva-snury-rezinki",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-metatel-nomu-oruziu/tetiva-snury-rezinki"
+            },
+            {
+              "name": "Приціли",
+              "slug": "pricely",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-metatel-nomu-oruziu/pricely"
+            },
+            {
+              "name": "Інші комплектуючі до метальної зброї",
+              "slug": "procie-komplektuusie-k-metatel-nomu-oruziu",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/komplektuusie-k-metatel-nomu-oruziu/procie-komplektuusie-k-metatel-nomu-oruziu"
+            }
+          ]
+        },
+        {
+          "name": "Кріплення для оптики",
+          "slug": "kreplenia-dla-optiki",
+          "url": "/uk/catalog/oruzie-i-komplektuusie/kreplenia-dla-optiki",
+          "children": [
+            {
+              "name": "Кільця і моноблоки",
+              "slug": "kol-ca-i-monobloki",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/kreplenia-dla-optiki/kol-ca-i-monobloki"
+            },
+            {
+              "name": "Планки, адаптершіни",
+              "slug": "planki-adaptersiny",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/kreplenia-dla-optiki/planki-adaptersiny"
+            },
+            {
+              "name": "Комплексні кріплення",
+              "slug": "kompleksnye-kreplenia",
+              "url": "/uk/catalog/oruzie-i-komplektuusie/kreplenia-dla-optiki/kompleksnye-kreplenia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Аксесуари до зброї та мисливства",
+      "slug": "aksessuary-k-oruziu",
+      "url": "/uk/catalog/aksessuary-k-oruziu",
+      "children": [
+        {
+          "name": "Мисливські аксесуари",
+          "slug": "ohotnic-i-aksessuary",
+          "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary",
+          "children": [
+            {
+              "name": "Чучела",
+              "slug": "cucela",
+              "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/cucela"
+            },
+            {
+              "name": "Горни",
+              "slug": "gorny",
+              "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/gorny"
+            },
+            {
+              "name": "Устаткування для маскування",
+              "slug": "oborudovanie-dla-maskirovki",
+              "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/oborudovanie-dla-maskirovki",
+              "children": [
+                {
+                  "name": "Засідки",
+                  "slug": "zasidki",
+                  "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/oborudovanie-dla-maskirovki/zasidki"
+                },
+                {
+                  "name": "Лабази",
+                  "slug": "labazy",
+                  "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/oborudovanie-dla-maskirovki/labazy"
+                }
+              ]
+            },
+            {
+              "name": "Маскування",
+              "slug": "maskirovki",
+              "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/maskirovki"
+            },
+            {
+              "name": "Мішки і підвіски для дичини",
+              "slug": "meski-i-podveski-dla-dici",
+              "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/meski-i-podveski-dla-dici"
+            },
+            {
+              "name": "Манкі",
+              "slug": "manki-2",
+              "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/manki-2",
+              "children": [
+                {
+                  "name": "Манки",
+                  "slug": "manki",
+                  "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/manki-2/manki"
+                },
+                {
+                  "name": "Електронні манки",
+                  "slug": "elektronnye-manki",
+                  "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/manki-2/elektronnye-manki"
+                },
+                {
+                  "name": "Чіпи для манків",
+                  "slug": "cipy-dla-mankov",
+                  "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/manki-2/cipy-dla-mankov"
+                },
+                {
+                  "name": "Інші комплектуючі для манків",
+                  "slug": "procie-komplektuusie-dla-mankov",
+                  "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/manki-2/procie-komplektuusie-dla-mankov"
+                },
+                {
+                  "name": "Духові манки",
+                  "slug": "duhovye-manki",
+                  "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/manki-2/duhovye-manki"
+                },
+                {
+                  "name": "Колокола",
+                  "slug": "kolokola",
+                  "url": "/uk/catalog/aksessuary-k-oruziu/ohotnic-i-aksessuary/manki-2/kolokola"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Зберігання та транспортування",
+          "slug": "hranenie-i-transportirovka",
+          "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka",
+          "children": [
+            {
+              "name": "Сейфи збройові",
+              "slug": "sejfy-oruzejnye",
+              "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/sejfy-oruzejnye"
+            },
+            {
+              "name": "Кейси",
+              "slug": "kejsy",
+              "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/kejsy"
+            },
+            {
+              "name": "Колчани",
+              "slug": "kolcany",
+              "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/kolcany"
+            },
+            {
+              "name": "Підсумки",
+              "slug": "podsumki",
+              "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/podsumki"
+            },
+            {
+              "name": "Кобури",
+              "slug": "kobury",
+              "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/kobury"
+            },
+            {
+              "name": "Коробки для патронів",
+              "slug": "korobki-dla-patronov",
+              "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/korobki-dla-patronov"
+            },
+            {
+              "name": "Патронташи і фіксатори",
+              "slug": "patrontasi-i-fiksatory-patronov",
+              "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/patrontasi-i-fiksatory-patronov"
+            },
+            {
+              "name": "Чохли",
+              "slug": "cehly",
+              "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/cehly",
+              "children": [
+                {
+                  "name": "Чохли збройові",
+                  "slug": "cehly-oruzejnye",
+                  "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/cehly/cehly-oruzejnye"
+                },
+                {
+                  "name": "Чохли для арбалетів та луків",
+                  "slug": "cehly-dla-arbaletov-i-lukov",
+                  "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/cehly/cehly-dla-arbaletov-i-lukov"
+                },
+                {
+                  "name": "Інші чохли",
+                  "slug": "procie-cehly",
+                  "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/cehly/procie-cehly"
+                }
+              ]
+            },
+            {
+              "name": "Ремені збройові",
+              "slug": "remni-oruzejnye",
+              "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/remni-oruzejnye"
+            },
+            {
+              "name": "Сейфи",
+              "slug": "sejfy",
+              "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/sejfy"
+            },
+            {
+              "name": "Патронташи",
+              "slug": "patrontasi",
+              "url": "/uk/catalog/aksessuary-k-oruziu/hranenie-i-transportirovka/patrontasi"
+            }
+          ]
+        },
+        {
+          "name": "Чистка та догляд",
+          "slug": "cistka-i-uhod",
+          "url": "/uk/catalog/aksessuary-k-oruziu/cistka-i-uhod",
+          "children": [
+            {
+              "name": "Набори для чищення",
+              "slug": "nabory-dla-cistki",
+              "url": "/uk/catalog/aksessuary-k-oruziu/cistka-i-uhod/nabory-dla-cistki"
+            },
+            {
+              "name": "Шомполи",
+              "slug": "sompoly",
+              "url": "/uk/catalog/aksessuary-k-oruziu/cistka-i-uhod/sompoly"
+            },
+            {
+              "name": "Насадки",
+              "slug": "nasadki-ersiki-visery-i-t-d",
+              "url": "/uk/catalog/aksessuary-k-oruziu/cistka-i-uhod/nasadki-ersiki-visery-i-t-d"
+            },
+            {
+              "name": "Протяжки",
+              "slug": "protazki",
+              "url": "/uk/catalog/aksessuary-k-oruziu/cistka-i-uhod/protazki"
+            },
+            {
+              "name": "Патчі для чищення",
+              "slug": "patci-dla-cistki",
+              "url": "/uk/catalog/aksessuary-k-oruziu/cistka-i-uhod/patci-dla-cistki"
+            },
+            {
+              "name": "Направляючі",
+              "slug": "napravlausie",
+              "url": "/uk/catalog/aksessuary-k-oruziu/cistka-i-uhod/napravlausie"
+            },
+            {
+              "name": "Підставки для чищення",
+              "slug": "podstavki-dla-cistki",
+              "url": "/uk/catalog/aksessuary-k-oruziu/cistka-i-uhod/podstavki-dla-cistki"
+            },
+            {
+              "name": "Засоби для чищення",
+              "slug": "sredstva-dla-cistki",
+              "url": "/uk/catalog/aksessuary-k-oruziu/cistka-i-uhod/sredstva-dla-cistki"
+            },
+            {
+              "name": "Інше для чищення",
+              "slug": "procee-dla-cistki",
+              "url": "/uk/catalog/aksessuary-k-oruziu/cistka-i-uhod/procee-dla-cistki"
+            }
+          ]
+        },
+        {
+          "name": "Стрілецькі аксесуари",
+          "slug": "strelkovye-aksessuary",
+          "url": "/uk/catalog/aksessuary-k-oruziu/strelkovye-aksessuary",
+          "children": [
+            {
+              "name": "Мішені",
+              "slug": "miseni",
+              "url": "/uk/catalog/aksessuary-k-oruziu/strelkovye-aksessuary/miseni"
+            },
+            {
+              "name": "Пристрої для запуску тарілок",
+              "slug": "ustrojstva-dla-zapuska-tarelok",
+              "url": "/uk/catalog/aksessuary-k-oruziu/strelkovye-aksessuary/ustrojstva-dla-zapuska-tarelok"
+            },
+            {
+              "name": "Тири і кулеуловлювачі",
+              "slug": "tiry-i-puleulavlivateli",
+              "url": "/uk/catalog/aksessuary-k-oruziu/strelkovye-aksessuary/tiry-i-puleulavlivateli"
+            },
+            {
+              "name": "Метеостанції",
+              "slug": "meteostancii",
+              "url": "/uk/catalog/aksessuary-k-oruziu/strelkovye-aksessuary/meteostancii"
+            },
+            {
+              "name": "Балістичні калькулятори",
+              "slug": "ballisticeskie-kal-kulatory",
+              "url": "/uk/catalog/aksessuary-k-oruziu/strelkovye-aksessuary/ballisticeskie-kal-kulatory"
+            },
+            {
+              "name": "Радіостанції",
+              "slug": "radiostancii",
+              "url": "/uk/catalog/aksessuary-k-oruziu/strelkovye-aksessuary/radiostancii"
+            },
+            {
+              "name": "Упори для стрільби",
+              "slug": "upory-dla-strel-by",
+              "url": "/uk/catalog/aksessuary-k-oruziu/strelkovye-aksessuary/upory-dla-strel-by"
+            },
+            {
+              "name": "Стрілецькі мати",
+              "slug": "strelkovye-maty",
+              "url": "/uk/catalog/aksessuary-k-oruziu/strelkovye-aksessuary/strelkovye-maty"
+            }
+          ]
+        },
+        {
+          "name": "Аксесуари для собак",
+          "slug": "aksessuary-dla-sobak",
+          "url": "/uk/catalog/aksessuary-k-oruziu/aksessuary-dla-sobak",
+          "children": [
+            {
+              "name": "Нашийники",
+              "slug": "osejniki",
+              "url": "/uk/catalog/aksessuary-k-oruziu/aksessuary-dla-sobak/osejniki"
+            },
+            {
+              "name": "Електро-нашийники",
+              "slug": "elektro-osejniki",
+              "url": "/uk/catalog/aksessuary-k-oruziu/aksessuary-dla-sobak/elektro-osejniki"
+            },
+            {
+              "name": "Апорти",
+              "slug": "aporty",
+              "url": "/uk/catalog/aksessuary-k-oruziu/aksessuary-dla-sobak/aporty"
+            },
+            {
+              "name": "Свистки",
+              "slug": "svistki",
+              "url": "/uk/catalog/aksessuary-k-oruziu/aksessuary-dla-sobak/svistki"
+            },
+            {
+              "name": "Системи GPS-стеження",
+              "slug": "sistemy-gps-slezenia",
+              "url": "/uk/catalog/aksessuary-k-oruziu/aksessuary-dla-sobak/sistemy-gps-slezenia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Боєприпаси",
+      "slug": "patrony",
+      "url": "/uk/catalog/patrony",
+      "children": [
+        {
+          "name": "Набої",
+          "slug": "patrony-2",
+          "url": "/uk/catalog/patrony/patrony-2",
+          "children": [
+            {
+              "name": "Патрони гладкоствольні",
+              "slug": "gladkostvol-nye",
+              "url": "/uk/catalog/patrony/patrony-2/gladkostvol-nye",
+              "children": [
+                {
+                  "name": "Дробові патрони",
+                  "slug": "drobovye-patrony",
+                  "url": "/uk/catalog/patrony/patrony-2/gladkostvol-nye/drobovye-patrony"
+                },
+                {
+                  "name": "Картеч",
+                  "slug": "kartec",
+                  "url": "/uk/catalog/patrony/patrony-2/gladkostvol-nye/kartec"
+                },
+                {
+                  "name": "Кульові патрони",
+                  "slug": "pulevye-patrony",
+                  "url": "/uk/catalog/patrony/patrony-2/gladkostvol-nye/pulevye-patrony"
+                }
+              ]
+            },
+            {
+              "name": "Патрони нарізні",
+              "slug": "nareznye",
+              "url": "/uk/catalog/patrony/patrony-2/nareznye"
+            },
+            {
+              "name": "Патрони травматичні",
+              "slug": "travmaticeskie",
+              "url": "/uk/catalog/patrony/patrony-2/travmaticeskie"
+            },
+            {
+              "name": "Патрони холості",
+              "slug": "holostye",
+              "url": "/uk/catalog/patrony/patrony-2/holostye"
+            }
+          ]
+        },
+        {
+          "name": "Пневматичні боєприпаси",
+          "slug": "pnevmaticeskie-boepripasy",
+          "url": "/uk/catalog/patrony/pnevmaticeskie-boepripasy",
+          "children": [
+            {
+              "name": "Пневматичні кулі",
+              "slug": "pnevmaticeskie-puli",
+              "url": "/uk/catalog/patrony/pnevmaticeskie-boepripasy/pnevmaticeskie-puli"
+            },
+            {
+              "name": "Пневматичні кульки",
+              "slug": "pnevmaticeskie-sariki",
+              "url": "/uk/catalog/patrony/pnevmaticeskie-boepripasy/pnevmaticeskie-sariki"
+            }
+          ]
+        },
+        {
+          "name": "Патрони Флобера",
+          "slug": "patrony-flobera",
+          "url": "/uk/catalog/patrony/patrony-flobera"
+        },
+        {
+          "name": "Релоадінг",
+          "slug": "reloading",
+          "url": "/uk/catalog/patrony/reloading",
+          "children": [
+            {
+              "name": "Кулі для спорядження",
+              "slug": "puli-dla-snarazenia-patronov",
+              "url": "/uk/catalog/patrony/reloading/puli-dla-snarazenia-patronov"
+            },
+            {
+              "name": "Гільзи",
+              "slug": "gil-zy-dla-snarazenia-patronov",
+              "url": "/uk/catalog/patrony/reloading/gil-zy-dla-snarazenia-patronov"
+            },
+            {
+              "name": "Капсюли",
+              "slug": "kapsuli-dla-snarazenia-patronov",
+              "url": "/uk/catalog/patrony/reloading/kapsuli-dla-snarazenia-patronov"
+            },
+            {
+              "name": "Порох",
+              "slug": "poroh-dla-snarazenia-patronov",
+              "url": "/uk/catalog/patrony/reloading/poroh-dla-snarazenia-patronov"
+            },
+            {
+              "name": "Устаткування",
+              "slug": "oborudovanie-dla-reloadinga",
+              "url": "/uk/catalog/patrony/reloading/oborudovanie-dla-reloadinga"
+            },
+            {
+              "name": "Комплектуючі",
+              "slug": "komplektuusie-dla-reloadinga",
+              "url": "/uk/catalog/patrony/reloading/komplektuusie-dla-reloadinga"
+            }
+          ]
+        },
+        {
+          "name": "Стріли",
+          "slug": "strely",
+          "url": "/uk/catalog/patrony/strely",
+          "children": [
+            {
+              "name": "Стріли для луків",
+              "slug": "strely-dla-lukov",
+              "url": "/uk/catalog/patrony/strely/strely-dla-lukov"
+            },
+            {
+              "name": "Стріли для арбалетів",
+              "slug": "strely-dla-arbaletov",
+              "url": "/uk/catalog/patrony/strely/strely-dla-arbaletov"
+            },
+            {
+              "name": "Наконечники",
+              "slug": "nakonecniki-dla-strel",
+              "url": "/uk/catalog/patrony/strely/nakonecniki-dla-strel"
+            },
+            {
+              "name": "Приналежності",
+              "slug": "prinadleznosti-dla-proizvodstva-strel",
+              "url": "/uk/catalog/patrony/strely/prinadleznosti-dla-proizvodstva-strel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ножі і інструменти",
+      "slug": "nozi-i-tocila",
+      "url": "/uk/catalog/nozi-i-tocila",
+      "children": [
+        {
+          "name": "Ножі й комплектуючі",
+          "slug": "nozi-i-komplektuusie",
+          "url": "/uk/catalog/nozi-i-tocila/nozi-i-komplektuusie",
+          "children": [
+            {
+              "name": "Ножі з фіксованим клинком",
+              "slug": "nozi-s-fiksirovannym-klinkom",
+              "url": "/uk/catalog/nozi-i-tocila/nozi-i-komplektuusie/nozi-s-fiksirovannym-klinkom"
+            },
+            {
+              "name": "Ножі складні",
+              "slug": "nozi-skladnye",
+              "url": "/uk/catalog/nozi-i-tocila/nozi-i-komplektuusie/nozi-skladnye"
+            },
+            {
+              "name": "Мечі і шаблі",
+              "slug": "meci-i-sabli",
+              "url": "/uk/catalog/nozi-i-tocila/nozi-i-komplektuusie/meci-i-sabli"
+            },
+            {
+              "name": "Тренувальна зброя",
+              "slug": "trenirovocnoe-oruzie",
+              "url": "/uk/catalog/nozi-i-tocila/nozi-i-komplektuusie/trenirovocnoe-oruzie"
+            },
+            {
+              "name": "Підставки для ножів",
+              "slug": "podstavki-dla-nozej",
+              "url": "/uk/catalog/nozi-i-tocila/nozi-i-komplektuusie/podstavki-dla-nozej"
+            },
+            {
+              "name": "Чохли та піхви для ножів",
+              "slug": "cehly-i-nozny-dla-nozej",
+              "url": "/uk/catalog/nozi-i-tocila/nozi-i-komplektuusie/cehly-i-nozny-dla-nozej"
+            }
+          ]
+        },
+        {
+          "name": "Інструменти",
+          "slug": "instrumenty",
+          "url": "/uk/catalog/nozi-i-tocila/instrumenty",
+          "children": [
+            {
+              "name": "Мачете",
+              "slug": "macete",
+              "url": "/uk/catalog/nozi-i-tocila/instrumenty/macete"
+            },
+            {
+              "name": "Сокири",
+              "slug": "topory",
+              "url": "/uk/catalog/nozi-i-tocila/instrumenty/topory"
+            },
+            {
+              "name": "Лопати",
+              "slug": "lopaty",
+              "url": "/uk/catalog/nozi-i-tocila/instrumenty/lopaty"
+            },
+            {
+              "name": "Набори інструментів",
+              "slug": "nabory-instrumentov",
+              "url": "/uk/catalog/nozi-i-tocila/instrumenty/nabory-instrumentov"
+            },
+            {
+              "name": "Мультітули",
+              "slug": "mul-tituly",
+              "url": "/uk/catalog/nozi-i-tocila/instrumenty/mul-tituly"
+            },
+            {
+              "name": "Пили",
+              "slug": "pily",
+              "url": "/uk/catalog/nozi-i-tocila/instrumenty/pily"
+            }
+          ]
+        },
+        {
+          "name": "Точильні пристосування",
+          "slug": "tocil-nye-prisposoblenia",
+          "url": "/uk/catalog/nozi-i-tocila/tocil-nye-prisposoblenia",
+          "children": [
+            {
+              "name": "Портативні точила",
+              "slug": "portativnye-tocila",
+              "url": "/uk/catalog/nozi-i-tocila/tocil-nye-prisposoblenia/portativnye-tocila"
+            },
+            {
+              "name": "Електроточила",
+              "slug": "elektrotocila",
+              "url": "/uk/catalog/nozi-i-tocila/tocil-nye-prisposoblenia/elektrotocila"
+            },
+            {
+              "name": "Настільні точила",
+              "slug": "nastol-nye-tocila",
+              "url": "/uk/catalog/nozi-i-tocila/tocil-nye-prisposoblenia/nastol-nye-tocila"
+            },
+            {
+              "name": "Змінні камені",
+              "slug": "smennye-kamni",
+              "url": "/uk/catalog/nozi-i-tocila/tocil-nye-prisposoblenia/smennye-kamni"
+            },
+            {
+              "name": "Аксесуари для точил",
+              "slug": "aksessuary-dla-tocil",
+              "url": "/uk/catalog/nozi-i-tocila/tocil-nye-prisposoblenia/aksessuary-dla-tocil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Оптика і комплектуючі",
+      "slug": "optika-i-kompelektuusie",
+      "url": "/uk/catalog/optika-i-kompelektuusie",
+      "children": [
+        {
+          "name": "Денна оптика",
+          "slug": "dnevnaa-optika",
+          "url": "/uk/catalog/optika-i-kompelektuusie/dnevnaa-optika",
+          "children": [
+            {
+              "name": "Оптичні приціли",
+              "slug": "opticeskie-pricely",
+              "url": "/uk/catalog/optika-i-kompelektuusie/dnevnaa-optika/opticeskie-pricely"
+            },
+            {
+              "name": "Коліматорні приціли",
+              "slug": "kollimatornye-pricely",
+              "url": "/uk/catalog/optika-i-kompelektuusie/dnevnaa-optika/kollimatornye-pricely"
+            },
+            {
+              "name": "Біноклі",
+              "slug": "binokli",
+              "url": "/uk/catalog/optika-i-kompelektuusie/dnevnaa-optika/binokli"
+            },
+            {
+              "name": "Монокуляри",
+              "slug": "monokulary",
+              "url": "/uk/catalog/optika-i-kompelektuusie/dnevnaa-optika/monokulary"
+            },
+            {
+              "name": "Зорові труби (телескопи)",
+              "slug": "zritel-nye-truby-teleskopy",
+              "url": "/uk/catalog/optika-i-kompelektuusie/dnevnaa-optika/zritel-nye-truby-teleskopy"
+            },
+            {
+              "name": "Далекоміри лазерні",
+              "slug": "dal-nomery-lazernye",
+              "url": "/uk/catalog/optika-i-kompelektuusie/dnevnaa-optika/dal-nomery-lazernye"
+            }
+          ]
+        },
+        {
+          "name": "Нічна оптика",
+          "slug": "nocnaa-optika",
+          "url": "/uk/catalog/optika-i-kompelektuusie/nocnaa-optika",
+          "children": [
+            {
+              "name": "Приціли нічного бачення",
+              "slug": "pricely-nocnogo-videnia",
+              "url": "/uk/catalog/optika-i-kompelektuusie/nocnaa-optika/pricely-nocnogo-videnia"
+            },
+            {
+              "name": "Бінокуляри нічного бачення",
+              "slug": "binokulary-nocnogo-videnia",
+              "url": "/uk/catalog/optika-i-kompelektuusie/nocnaa-optika/binokulary-nocnogo-videnia"
+            },
+            {
+              "name": "Окуляри нічного бачення",
+              "slug": "ocki-nocnogo-videnia",
+              "url": "/uk/catalog/optika-i-kompelektuusie/nocnaa-optika/ocki-nocnogo-videnia"
+            },
+            {
+              "name": "Додаткові аксесуари до ПНВ",
+              "slug": "dopolnitel-nye-aksessuary-k-pnv",
+              "url": "/uk/catalog/optika-i-kompelektuusie/nocnaa-optika/dopolnitel-nye-aksessuary-k-pnv"
+            },
+            {
+              "name": "Монокуляри нічного бачення",
+              "slug": "monokulary-nocnogo-videnia",
+              "url": "/uk/catalog/optika-i-kompelektuusie/nocnaa-optika/monokulary-nocnogo-videnia"
+            }
+          ]
+        },
+        {
+          "name": "Тепловізійна оптика",
+          "slug": "teplovizionnaa-optika",
+          "url": "/uk/catalog/optika-i-kompelektuusie/teplovizionnaa-optika",
+          "children": [
+            {
+              "name": "Тепловізійні приціли",
+              "slug": "teplovizionnye-pricely",
+              "url": "/uk/catalog/optika-i-kompelektuusie/teplovizionnaa-optika/teplovizionnye-pricely"
+            },
+            {
+              "name": "Тепловізійні монокуляри",
+              "slug": "teplovizionnye-monokulary",
+              "url": "/uk/catalog/optika-i-kompelektuusie/teplovizionnaa-optika/teplovizionnye-monokulary"
+            },
+            {
+              "name": "Тепловізійні бінокуляри",
+              "slug": "teplovizionnye-binokulary",
+              "url": "/uk/catalog/optika-i-kompelektuusie/teplovizionnaa-optika/teplovizionnye-binokulary"
+            }
+          ]
+        },
+        {
+          "name": "Комплектуючі до оптики",
+          "slug": "komplektuusie-k-optike",
+          "url": "/uk/catalog/optika-i-kompelektuusie/komplektuusie-k-optike",
+          "children": [
+            {
+              "name": "Кришки й бленди",
+              "slug": "kryski-i-blendy",
+              "url": "/uk/catalog/optika-i-kompelektuusie/komplektuusie-k-optike/kryski-i-blendy"
+            },
+            {
+              "name": "Чохли для оптики",
+              "slug": "cehly-dla-optiki",
+              "url": "/uk/catalog/optika-i-kompelektuusie/komplektuusie-k-optike/cehly-dla-optiki"
+            },
+            {
+              "name": "Штативи",
+              "slug": "stativy",
+              "url": "/uk/catalog/optika-i-kompelektuusie/komplektuusie-k-optike/stativy"
+            },
+            {
+              "name": "Адаптери і перехідники",
+              "slug": "adaptery-i-perehodniki",
+              "url": "/uk/catalog/optika-i-kompelektuusie/komplektuusie-k-optike/adaptery-i-perehodniki"
+            },
+            {
+              "name": "Засоби по догляду за оптикою",
+              "slug": "sredstva-po-uhodu-za-optikoj",
+              "url": "/uk/catalog/optika-i-kompelektuusie/komplektuusie-k-optike/sredstva-po-uhodu-za-optikoj"
+            },
+            {
+              "name": "Ремені для оптики",
+              "slug": "remni-dla-optiki",
+              "url": "/uk/catalog/optika-i-kompelektuusie/komplektuusie-k-optike/remni-dla-optiki"
+            },
+            {
+              "name": "Окуляри для телескопів",
+              "slug": "okulary-dla-teleskopov",
+              "url": "/uk/catalog/optika-i-kompelektuusie/komplektuusie-k-optike/okulary-dla-teleskopov"
+            },
+            {
+              "name": "Наочники",
+              "slug": "naglazniki",
+              "url": "/uk/catalog/optika-i-kompelektuusie/komplektuusie-k-optike/naglazniki"
+            },
+            {
+              "name": "Інші комплектуючі для оптики",
+              "slug": "procie-komplektuusie-dla-optiki",
+              "url": "/uk/catalog/optika-i-kompelektuusie/komplektuusie-k-optike/procie-komplektuusie-dla-optiki"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Одяг та екіпірування",
+      "slug": "odezda-i-ekipirovka",
+      "url": "/uk/catalog/odezda-i-ekipirovka",
+      "children": [
+        {
+          "name": "Взуття",
+          "slug": "obuv",
+          "url": "/uk/catalog/odezda-i-ekipirovka/obuv",
+          "children": [
+            {
+              "name": "Черевики",
+              "slug": "botinki",
+              "url": "/uk/catalog/odezda-i-ekipirovka/obuv/botinki"
+            },
+            {
+              "name": "Гумові чоботи",
+              "slug": "rezinovye-sapogi",
+              "url": "/uk/catalog/odezda-i-ekipirovka/obuv/rezinovye-sapogi"
+            },
+            {
+              "name": "Заброди і комбінезони",
+              "slug": "zabrody-i-kombinezony",
+              "url": "/uk/catalog/odezda-i-ekipirovka/obuv/zabrody-i-kombinezony"
+            },
+            {
+              "name": "Кросівки",
+              "slug": "krossovki",
+              "url": "/uk/catalog/odezda-i-ekipirovka/obuv/krossovki"
+            },
+            {
+              "name": "Чоботи",
+              "slug": "sapogi",
+              "url": "/uk/catalog/odezda-i-ekipirovka/obuv/sapogi"
+            },
+            {
+              "name": "Сандалі",
+              "slug": "sandali",
+              "url": "/uk/catalog/odezda-i-ekipirovka/obuv/sandali"
+            },
+            {
+              "name": "Інше взуття",
+              "slug": "procaa-obuv",
+              "url": "/uk/catalog/odezda-i-ekipirovka/obuv/procaa-obuv"
+            }
+          ]
+        },
+        {
+          "name": "Верхній одяг",
+          "slug": "verhnaa-odezda",
+          "url": "/uk/catalog/odezda-i-ekipirovka/verhnaa-odezda",
+          "children": [
+            {
+              "name": "Куртки",
+              "slug": "kurtki",
+              "url": "/uk/catalog/odezda-i-ekipirovka/verhnaa-odezda/kurtki"
+            },
+            {
+              "name": "Костюми",
+              "slug": "kostumy",
+              "url": "/uk/catalog/odezda-i-ekipirovka/verhnaa-odezda/kostumy"
+            },
+            {
+              "name": "Пуловери та светри",
+              "slug": "pulovery-i-svitera",
+              "url": "/uk/catalog/odezda-i-ekipirovka/verhnaa-odezda/pulovery-i-svitera"
+            },
+            {
+              "name": "Піджаки і жилети",
+              "slug": "pidzaki-i-zilety",
+              "url": "/uk/catalog/odezda-i-ekipirovka/verhnaa-odezda/pidzaki-i-zilety"
+            },
+            {
+              "name": "Сорочки та теніски",
+              "slug": "rubaski-i-tenniski",
+              "url": "/uk/catalog/odezda-i-ekipirovka/verhnaa-odezda/rubaski-i-tenniski"
+            },
+            {
+              "name": "Футболки",
+              "slug": "futbolki",
+              "url": "/uk/catalog/odezda-i-ekipirovka/verhnaa-odezda/futbolki"
+            },
+            {
+              "name": "Штани й комбінезони",
+              "slug": "bruki-i-kombinezony",
+              "url": "/uk/catalog/odezda-i-ekipirovka/verhnaa-odezda/bruki-i-kombinezony"
+            },
+            {
+              "name": "Шорти",
+              "slug": "sorty",
+              "url": "/uk/catalog/odezda-i-ekipirovka/verhnaa-odezda/sorty"
+            }
+          ]
+        },
+        {
+          "name": "Білизна та аксесуари",
+          "slug": "bel-e-i-aksessuary",
+          "url": "/uk/catalog/odezda-i-ekipirovka/bel-e-i-aksessuary",
+          "children": [
+            {
+              "name": "Термобілизна",
+              "slug": "termobel-e",
+              "url": "/uk/catalog/odezda-i-ekipirovka/bel-e-i-aksessuary/termobel-e"
+            },
+            {
+              "name": "Шкарпетки",
+              "slug": "noski",
+              "url": "/uk/catalog/odezda-i-ekipirovka/bel-e-i-aksessuary/noski"
+            },
+            {
+              "name": "Рукавички",
+              "slug": "percatki",
+              "url": "/uk/catalog/odezda-i-ekipirovka/bel-e-i-aksessuary/percatki"
+            },
+            {
+              "name": "Пояса",
+              "slug": "poasa",
+              "url": "/uk/catalog/odezda-i-ekipirovka/bel-e-i-aksessuary/poasa"
+            },
+            {
+              "name": "Нашивки і патчі",
+              "slug": "nasivki-i-patci",
+              "url": "/uk/catalog/odezda-i-ekipirovka/bel-e-i-aksessuary/nasivki-i-patci"
+            }
+          ]
+        },
+        {
+          "name": "Екіпірування",
+          "slug": "ekipirovka",
+          "url": "/uk/catalog/odezda-i-ekipirovka/ekipirovka",
+          "children": [
+            {
+              "name": "Розвантажувальні і бронежилети",
+              "slug": "razgruzocnye-i-bronezilety",
+              "url": "/uk/catalog/odezda-i-ekipirovka/ekipirovka/razgruzocnye-i-bronezilety"
+            },
+            {
+              "name": "Страхувальні жилети",
+              "slug": "strahovocnye-zilety",
+              "url": "/uk/catalog/odezda-i-ekipirovka/ekipirovka/strahovocnye-zilety"
+            },
+            {
+              "name": "Бронепластини",
+              "slug": "broneplastiny",
+              "url": "/uk/catalog/odezda-i-ekipirovka/ekipirovka/broneplastiny"
+            },
+            {
+              "name": "Шоломи",
+              "slug": "slemy",
+              "url": "/uk/catalog/odezda-i-ekipirovka/ekipirovka/slemy"
+            },
+            {
+              "name": "Навушники і беруші протишумні",
+              "slug": "nausniki-i-berusi-protivosumnye",
+              "url": "/uk/catalog/odezda-i-ekipirovka/ekipirovka/nausniki-i-berusi-protivosumnye"
+            },
+            {
+              "name": "Окуляри",
+              "slug": "ocki",
+              "url": "/uk/catalog/odezda-i-ekipirovka/ekipirovka/ocki",
+              "children": [
+                {
+                  "name": "Балістичні окуляри",
+                  "slug": "ballisticeskie-ocki",
+                  "url": "/uk/catalog/odezda-i-ekipirovka/ekipirovka/ocki/ballisticeskie-ocki"
+                },
+                {
+                  "name": "Поляризаційні окуляри",
+                  "slug": "polarizacionnye-ocki",
+                  "url": "/uk/catalog/odezda-i-ekipirovka/ekipirovka/ocki/polarizacionnye-ocki"
+                },
+                {
+                  "name": "Спортивні окуляри",
+                  "slug": "sportivnye-ocki",
+                  "url": "/uk/catalog/odezda-i-ekipirovka/ekipirovka/ocki/sportivnye-ocki"
+                },
+                {
+                  "name": "Лінзи та оправи",
+                  "slug": "linzy-i-opravy",
+                  "url": "/uk/catalog/odezda-i-ekipirovka/ekipirovka/ocki/linzy-i-opravy"
+                },
+                {
+                  "name": "Футляри для окулярів",
+                  "slug": "futlary-dla-ockov",
+                  "url": "/uk/catalog/odezda-i-ekipirovka/ekipirovka/ocki/futlary-dla-ockov"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Головні убори",
+          "slug": "golovnye-ubory",
+          "url": "/uk/catalog/odezda-i-ekipirovka/golovnye-ubory",
+          "children": [
+            {
+              "name": "Кепки",
+              "slug": "kepki",
+              "url": "/uk/catalog/odezda-i-ekipirovka/golovnye-ubory/kepki"
+            },
+            {
+              "name": "Шапки",
+              "slug": "sapki",
+              "url": "/uk/catalog/odezda-i-ekipirovka/golovnye-ubory/sapki"
+            },
+            {
+              "name": "Шляпи",
+              "slug": "slapy",
+              "url": "/uk/catalog/odezda-i-ekipirovka/golovnye-ubory/slapy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Спорядження і туризм",
+      "slug": "snarazenie-i-turizm",
+      "url": "/uk/catalog/snarazenie-i-turizm",
+      "children": [
+        {
+          "name": "Спорядження",
+          "slug": "snarazenie",
+          "url": "/uk/catalog/snarazenie-i-turizm/snarazenie",
+          "children": [
+            {
+              "name": "Рюкзаки",
+              "slug": "rukzaki",
+              "url": "/uk/catalog/snarazenie-i-turizm/snarazenie/rukzaki"
+            },
+            {
+              "name": "Сумки",
+              "slug": "sumki",
+              "url": "/uk/catalog/snarazenie-i-turizm/snarazenie/sumki"
+            },
+            {
+              "name": "Стяжні ремені, кріплення і карабіни",
+              "slug": "staznye-remni-kreplenia-i-karabiny",
+              "url": "/uk/catalog/snarazenie-i-turizm/snarazenie/staznye-remni-kreplenia-i-karabiny"
+            },
+            {
+              "name": "Гермопродукція",
+              "slug": "germoprodukcia",
+              "url": "/uk/catalog/snarazenie-i-turizm/snarazenie/germoprodukcia"
+            },
+            {
+              "name": "Гідратори - питні системи",
+              "slug": "gidratory-pit-evye-sistemy",
+              "url": "/uk/catalog/snarazenie-i-turizm/snarazenie/gidratory-pit-evye-sistemy"
+            },
+            {
+              "name": "Гаманці",
+              "slug": "kosel-ki",
+              "url": "/uk/catalog/snarazenie-i-turizm/snarazenie/kosel-ki"
+            },
+            {
+              "name": "Трекінгові палиці",
+              "slug": "trekkingovye-palki",
+              "url": "/uk/catalog/snarazenie-i-turizm/snarazenie/trekkingovye-palki"
+            },
+            {
+              "name": "Чохли для спорядження",
+              "slug": "cehly-dla-snarazenia",
+              "url": "/uk/catalog/snarazenie-i-turizm/snarazenie/cehly-dla-snarazenia"
+            },
+            {
+              "name": "Туристичні рушники",
+              "slug": "turisticeskie-polotenca",
+              "url": "/uk/catalog/snarazenie-i-turizm/snarazenie/turisticeskie-polotenca"
+            },
+            {
+              "name": "Спортивний годинник",
+              "slug": "sportivnye-casy",
+              "url": "/uk/catalog/snarazenie-i-turizm/snarazenie/sportivnye-casy"
+            }
+          ]
+        },
+        {
+          "name": "Туризм і кемпінг",
+          "slug": "turizm-i-kemping",
+          "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping",
+          "children": [
+            {
+              "name": "Газове обладнання",
+              "slug": "gazovoe-oborudovanie",
+              "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/gazovoe-oborudovanie",
+              "children": [
+                {
+                  "name": "Газові різаки",
+                  "slug": "gazovye-rezaki",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/gazovoe-oborudovanie/gazovye-rezaki"
+                },
+                {
+                  "name": "Газові лампи",
+                  "slug": "gazovye-lampy",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/gazovoe-oborudovanie/gazovye-lampy"
+                },
+                {
+                  "name": "Газові обігрівачі",
+                  "slug": "gazovye-obogrevateli",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/gazovoe-oborudovanie/gazovye-obogrevateli"
+                },
+                {
+                  "name": "Газові балони та аксесуари",
+                  "slug": "gazovye-ballony-i-aksessuary",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/gazovoe-oborudovanie/gazovye-ballony-i-aksessuary"
+                },
+                {
+                  "name": "Газові пальники та плити",
+                  "slug": "gazovye-gorelki-i-plity",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/gazovoe-oborudovanie/gazovye-gorelki-i-plity"
+                }
+              ]
+            },
+            {
+              "name": "Туристичний посуд",
+              "slug": "turisticeskaa-posuda",
+              "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/turisticeskaa-posuda",
+              "children": [
+                {
+                  "name": "Казанки і триноги",
+                  "slug": "kazanki-i-trinogi",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/turisticeskaa-posuda/kazanki-i-trinogi"
+                },
+                {
+                  "name": "Мангали і грилі",
+                  "slug": "mangaly-i-grili",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/turisticeskaa-posuda/mangaly-i-grili"
+                },
+                {
+                  "name": "Посуд і столові прибори",
+                  "slug": "posud-i-stolovye-pribory",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/turisticeskaa-posuda/posud-i-stolovye-pribory"
+                },
+                {
+                  "name": "Фільтри для води",
+                  "slug": "fil-try-dla-vody",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/turisticeskaa-posuda/fil-try-dla-vody"
+                }
+              ]
+            },
+            {
+              "name": "Термопродукція",
+              "slug": "termoprodukcia",
+              "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/termoprodukcia",
+              "children": [
+                {
+                  "name": "Термоси",
+                  "slug": "termosy",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/termoprodukcia/termosy"
+                },
+                {
+                  "name": "Термоконтейнери",
+                  "slug": "termokontejnery",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/termoprodukcia/termokontejnery"
+                },
+                {
+                  "name": "Автохолодильники",
+                  "slug": "avtoholodil-niki",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/termoprodukcia/avtoholodil-niki"
+                }
+              ]
+            },
+            {
+              "name": "Крісла та стільці",
+              "slug": "kresla-i-stul-a",
+              "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/kresla-i-stul-a"
+            },
+            {
+              "name": "Розкладачки і гамаки",
+              "slug": "raskladuski-i-gamaki",
+              "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/raskladuski-i-gamaki"
+            },
+            {
+              "name": "Столи туристичні",
+              "slug": "stoly-turisticeskie",
+              "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/stoly-turisticeskie"
+            },
+            {
+              "name": "Намети, тенти і парасольки",
+              "slug": "palatki-tenty-i-zonty",
+              "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/palatki-tenty-i-zonty",
+              "children": [
+                {
+                  "name": "Палатки",
+                  "slug": "palatki",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/palatki-tenty-i-zonty/palatki"
+                },
+                {
+                  "name": "Тенти",
+                  "slug": "tenty",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/palatki-tenty-i-zonty/tenty"
+                },
+                {
+                  "name": "Зонти",
+                  "slug": "zonty-2",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/palatki-tenty-i-zonty/zonty-2"
+                }
+              ]
+            },
+            {
+              "name": "Спальники, килимки і подушки",
+              "slug": "spal-niki-kovriki-i-poduski",
+              "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/spal-niki-kovriki-i-poduski",
+              "children": [
+                {
+                  "name": "Спальні мішки",
+                  "slug": "spal-nye-meski",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/spal-niki-kovriki-i-poduski/spal-nye-meski"
+                },
+                {
+                  "name": "Килимки",
+                  "slug": "kovriki",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/spal-niki-kovriki-i-poduski/kovriki"
+                },
+                {
+                  "name": "Подушки",
+                  "slug": "poduski",
+                  "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/spal-niki-kovriki-i-poduski/poduski"
+                }
+              ]
+            },
+            {
+              "name": "Антимоскітні пристрої та засоби",
+              "slug": "antimoskitnye-ustrojstva-i-sredstva",
+              "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/antimoskitnye-ustrojstva-i-sredstva"
+            },
+            {
+              "name": "Біотуалети і душі",
+              "slug": "biotualety-i-dusi",
+              "url": "/uk/catalog/snarazenie-i-turizm/turizm-i-kemping/biotualety-i-dusi"
+            }
+          ]
+        },
+        {
+          "name": "Активний відпочинок",
+          "slug": "aktivnyj-otdyh",
+          "url": "/uk/catalog/snarazenie-i-turizm/aktivnyj-otdyh",
+          "children": [
+            {
+              "name": "Засоби для виживання",
+              "slug": "sredstva-dla-vyzivania",
+              "url": "/uk/catalog/snarazenie-i-turizm/aktivnyj-otdyh/sredstva-dla-vyzivania",
+              "children": [
+                {
+                  "name": "GPS-навігатори",
+                  "slug": "gps-navigatory",
+                  "url": "/uk/catalog/snarazenie-i-turizm/aktivnyj-otdyh/sredstva-dla-vyzivania/gps-navigatory"
+                },
+                {
+                  "name": "Компаси",
+                  "slug": "kompasy",
+                  "url": "/uk/catalog/snarazenie-i-turizm/aktivnyj-otdyh/sredstva-dla-vyzivania/kompasy"
+                },
+                {
+                  "name": "Кресало та засоби для розпалювання",
+                  "slug": "kresalo-i-sredstva-dla-razvedenia-ogna",
+                  "url": "/uk/catalog/snarazenie-i-turizm/aktivnyj-otdyh/sredstva-dla-vyzivania/kresalo-i-sredstva-dla-razvedenia-ogna"
+                },
+                {
+                  "name": "Інше спорядження для виживання",
+                  "slug": "procee-snarazenie-dla-vyzivania",
+                  "url": "/uk/catalog/snarazenie-i-turizm/aktivnyj-otdyh/sredstva-dla-vyzivania/procee-snarazenie-dla-vyzivania"
+                }
+              ]
+            },
+            {
+              "name": "Металошукачі",
+              "slug": "metalloiskateli",
+              "url": "/uk/catalog/snarazenie-i-turizm/aktivnyj-otdyh/metalloiskateli"
+            },
+            {
+              "name": "Action-камери",
+              "slug": "action-kamery",
+              "url": "/uk/catalog/snarazenie-i-turizm/aktivnyj-otdyh/action-kamery",
+              "children": [
+                {
+                  "name": "Відеокамери",
+                  "slug": "videokamery",
+                  "url": "/uk/catalog/snarazenie-i-turizm/aktivnyj-otdyh/action-kamery/videokamery"
+                },
+                {
+                  "name": "Аксесуари",
+                  "slug": "aksessuary",
+                  "url": "/uk/catalog/snarazenie-i-turizm/aktivnyj-otdyh/action-kamery/aksessuary"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Фонарі та комплектуючі",
+          "slug": "fonari-i-komplektuusie",
+          "url": "/uk/catalog/snarazenie-i-turizm/fonari-i-komplektuusie",
+          "children": [
+            {
+              "name": "Ліхтарі",
+              "slug": "fonari",
+              "url": "/uk/catalog/snarazenie-i-turizm/fonari-i-komplektuusie/fonari",
+              "children": [
+                {
+                  "name": "Світлодіодні фонари (LED)",
+                  "slug": "svetodiodnye-fonari-led",
+                  "url": "/uk/catalog/snarazenie-i-turizm/fonari-i-komplektuusie/fonari/svetodiodnye-fonari-led"
+                },
+                {
+                  "name": "Ксенонові фонарі",
+                  "slug": "ksenonovye-fonari",
+                  "url": "/uk/catalog/snarazenie-i-turizm/fonari-i-komplektuusie/fonari/ksenonovye-fonari"
+                },
+                {
+                  "name": "Лазерні фонарі",
+                  "slug": "lazernye-fonari",
+                  "url": "/uk/catalog/snarazenie-i-turizm/fonari-i-komplektuusie/fonari/lazernye-fonari"
+                }
+              ]
+            },
+            {
+              "name": "Кріплення для ліхтарів",
+              "slug": "kreplenie-dla-fonarej",
+              "url": "/uk/catalog/snarazenie-i-turizm/fonari-i-komplektuusie/kreplenie-dla-fonarej"
+            },
+            {
+              "name": "Світлофільтри",
+              "slug": "svetofil-try-dla-fonarej",
+              "url": "/uk/catalog/snarazenie-i-turizm/fonari-i-komplektuusie/svetofil-try-dla-fonarej"
+            },
+            {
+              "name": "Елементи живлення",
+              "slug": "elementy-pitania",
+              "url": "/uk/catalog/snarazenie-i-turizm/fonari-i-komplektuusie/elementy-pitania"
+            },
+            {
+              "name": "Зарядні пристрої",
+              "slug": "zaradnye-ustrojstva",
+              "url": "/uk/catalog/snarazenie-i-turizm/fonari-i-komplektuusie/zaradnye-ustrojstva"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Сувенірна продукція",
+      "slug": "suvenirnaa-produkcia",
+      "url": "/uk/catalog/suvenirnaa-produkcia",
+      "children": [
+        {
+          "name": "Декор і сувеніри",
+          "slug": "dekor-i-suveniry",
+          "url": "/uk/catalog/suvenirnaa-produkcia/dekor-i-suveniry",
+          "children": [
+            {
+              "name": "Сувеніри",
+              "slug": "suveniry",
+              "url": "/uk/catalog/suvenirnaa-produkcia/dekor-i-suveniry/suveniry"
+            },
+            {
+              "name": "Декор",
+              "slug": "dekor",
+              "url": "/uk/catalog/suvenirnaa-produkcia/dekor-i-suveniry/dekor"
+            },
+            {
+              "name": "Макети зброї (ММГ)",
+              "slug": "makety-oruzia-mmg",
+              "url": "/uk/catalog/suvenirnaa-produkcia/dekor-i-suveniry/makety-oruzia-mmg"
+            },
+            {
+              "name": "Столові прибори",
+              "slug": "stolovye-prinadleznosti",
+              "url": "/uk/catalog/suvenirnaa-produkcia/dekor-i-suveniry/stolovye-prinadleznosti"
+            },
+            {
+              "name": "Чучела та шкури тварин",
+              "slug": "cucela-i-skury-zivotnyh",
+              "url": "/uk/catalog/suvenirnaa-produkcia/dekor-i-suveniry/cucela-i-skury-zivotnyh"
+            },
+            {
+              "name": "DVD диски",
+              "slug": "dvd-diski",
+              "url": "/uk/catalog/suvenirnaa-produkcia/dekor-i-suveniry/dvd-diski"
+            }
+          ]
+        },
+        {
+          "name": "Поліграфія",
+          "slug": "poligrafia",
+          "url": "/uk/catalog/suvenirnaa-produkcia/poligrafia",
+          "children": [
+            {
+              "name": "Журнали",
+              "slug": "zurnaly",
+              "url": "/uk/catalog/suvenirnaa-produkcia/poligrafia/zurnaly"
+            },
+            {
+              "name": "Календарі",
+              "slug": "kalendari",
+              "url": "/uk/catalog/suvenirnaa-produkcia/poligrafia/kalendari"
+            },
+            {
+              "name": "Книжки",
+              "slug": "knigi",
+              "url": "/uk/catalog/suvenirnaa-produkcia/poligrafia/knigi"
+            }
+          ]
+        },
+        {
+          "name": "Салютні установки",
+          "slug": "salutnye-ustanovki",
+          "url": "/uk/catalog/suvenirnaa-produkcia/salutnye-ustanovki",
+          "children": [
+            {
+              "name": "Піротехніка",
+              "slug": "pirotehnika",
+              "url": "/uk/catalog/suvenirnaa-produkcia/salutnye-ustanovki/pirotehnika"
+            },
+            {
+              "name": "Салюти",
+              "slug": "saluty",
+              "url": "/uk/catalog/suvenirnaa-produkcia/salutnye-ustanovki/saluty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Комісійна торгівля",
+      "slug": "komissionnaa-torgovla",
+      "url": "/uk/catalog/komissionnaa-torgovla",
+      "children": [
+        {
+          "name": "Комісійна зброя",
+          "slug": "komissionnoe-oruzie",
+          "url": "/uk/catalog/komissionnaa-torgovla/komissionnoe-oruzie",
+          "children": [
+            {
+              "name": "Гладкоствольна",
+              "slug": "gladkostvol-noe",
+              "url": "/uk/catalog/komissionnaa-torgovla/komissionnoe-oruzie/gladkostvol-noe"
+            },
+            {
+              "name": "Нарізна",
+              "slug": "nareznoe",
+              "url": "/uk/catalog/komissionnaa-torgovla/komissionnoe-oruzie/nareznoe"
+            },
+            {
+              "name": "Травматична",
+              "slug": "travmaticeskoe",
+              "url": "/uk/catalog/komissionnaa-torgovla/komissionnoe-oruzie/travmaticeskoe"
+            },
+            {
+              "name": "Помпове",
+              "slug": "pompovoe",
+              "url": "/uk/catalog/komissionnaa-torgovla/komissionnoe-oruzie/pompovoe"
+            },
+            {
+              "name": "Інша комісійна зброя",
+              "slug": "procee-2",
+              "url": "/uk/catalog/komissionnaa-torgovla/komissionnoe-oruzie/procee-2"
+            }
+          ]
+        },
+        {
+          "name": "Комісійна оптика",
+          "slug": "komissionnaa-optika",
+          "url": "/uk/catalog/komissionnaa-torgovla/komissionnaa-optika"
+        },
+        {
+          "name": "Комісійна пневматика",
+          "slug": "komissionnaa-pnevmatika",
+          "url": "/uk/catalog/komissionnaa-torgovla/komissionnaa-pnevmatika"
+        },
+        {
+          "name": "Комісійні аксесуари",
+          "slug": "komissionnye-aksessuary",
+          "url": "/uk/catalog/komissionnaa-torgovla/komissionnye-aksessuary",
+          "children": [
+            {
+              "name": "Комплектуючі",
+              "slug": "komplektuusie",
+              "url": "/uk/catalog/komissionnaa-torgovla/komissionnye-aksessuary/komplektuusie"
+            },
+            {
+              "name": "Шкіргалантерея",
+              "slug": "kozgalanterea",
+              "url": "/uk/catalog/komissionnaa-torgovla/komissionnye-aksessuary/kozgalanterea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Подарункові сертифікати",
+      "slug": "podarocnye-sertifikaty",
+      "url": "/uk/catalog/podarocnye-sertifikaty"
+    },
+    {
+      "name": "Погрібець мисливця",
+      "slug": "pogribec-mislivca",
+      "url": "/uk/catalog/pogribec-mislivca",
+      "children": [
+        {
+          "name": "Віскі",
+          "slug": "viski",
+          "url": "/uk/catalog/pogribec-mislivca/viski"
+        },
+        {
+          "name": "Горілка",
+          "slug": "gorilka",
+          "url": "/uk/catalog/pogribec-mislivca/gorilka"
+        },
+        {
+          "name": "Вино",
+          "slug": "vino",
+          "url": "/uk/catalog/pogribec-mislivca/vino"
+        },
+        {
+          "name": "Коньяк",
+          "slug": "konak",
+          "url": "/uk/catalog/pogribec-mislivca/konak"
+        }
+      ]
+    }
+  ]
+}

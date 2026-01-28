@@ -1,0 +1,95 @@
+{
+  "source": "https://pogribetsmislivtsa.wixsite.com/ztpm",
+  "categories": [
+    {
+      "name": "Вино",
+      "slug": "vyno",
+      "children": [
+        {
+          "name": "Червоне вино",
+          "slug": "chervone-vyno"
+        },
+        {
+          "name": "Біле вино",
+          "slug": "bile-vyno"
+        },
+        {
+          "name": "Рожеве вино",
+          "slug": "rozheve-vyno"
+        }
+      ]
+    },
+    {
+      "name": "Міцна група",
+      "slug": "mitsna-hrupa",
+      "children": [
+        {
+          "name": "Горілка",
+          "slug": "horilka"
+        },
+        {
+          "name": "Вермут",
+          "slug": "vermut"
+        },
+        {
+          "name": "Джин",
+          "slug": "dzhyn"
+        },
+        {
+          "name": "Віскі та Бурбон",
+          "slug": "viski-ta-burbon"
+        },
+        {
+          "name": "Ром",
+          "slug": "rom"
+        },
+        {
+          "name": "Лікер",
+          "slug": "liker"
+        },
+        {
+          "name": "Коньяк",
+          "slug": "koniak"
+        },
+        {
+          "name": "Бренді",
+          "slug": "brendi"
+        },
+        {
+          "name": "Текіла",
+          "slug": "tekila"
+        },
+        {
+          "name": "Абсент",
+          "slug": "absent"
+        },
+        {
+          "name": "Бальзам",
+          "slug": "balzam"
+        },
+        {
+          "name": "Чача",
+          "slug": "chacha"
+        }
+      ]
+    },
+    {
+      "name": "Напої",
+      "slug": "napoi",
+      "children": [
+        {
+          "name": "Пиво та сидр",
+          "slug": "pyvo-ta-sydr"
+        },
+        {
+          "name": "Алкогольні напої",
+          "slug": "alkoholni-napoi"
+        },
+        {
+          "name": "Безалкогольні напої",
+          "slug": "bezalkoholni-napoi"
+        }
+      ]
+    }
+  ]
+}

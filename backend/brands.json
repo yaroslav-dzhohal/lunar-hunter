@@ -1,0 +1,1186 @@
+{
+  "source": "https://fobos.net.ua",
+  "total_count": 237,
+  "brands": [
+    {
+      "name": "A-TEC",
+      "slug": "a-tec",
+      "url": "/uk/brands/a-tec"
+    },
+    {
+      "name": "ACE Precision",
+      "slug": "ace-precision",
+      "url": "/uk/brands/ace-precision"
+    },
+    {
+      "name": "Aimpoint",
+      "slug": "aimpoint",
+      "url": "/uk/brands/aimpoint"
+    },
+    {
+      "name": "Air Precision",
+      "slug": "air-precision",
+      "url": "/uk/brands/air-precision"
+    },
+    {
+      "name": "Alfa",
+      "slug": "alfa",
+      "url": "/uk/brands/alfa"
+    },
+    {
+      "name": "Allen",
+      "slug": "allen",
+      "url": "/uk/brands/allen"
+    },
+    {
+      "name": "ASC",
+      "slug": "asc",
+      "url": "/uk/brands/asc"
+    },
+    {
+      "name": "ASE UTRA",
+      "slug": "ase-utra",
+      "url": "/uk/brands/ase-utra"
+    },
+    {
+      "name": "ATA ARMS",
+      "slug": "ata-arms",
+      "url": "/uk/brands/ata-arms"
+    },
+    {
+      "name": "ATI",
+      "slug": "ati",
+      "url": "/uk/brands/ati"
+    },
+    {
+      "name": "Baikal",
+      "slug": "baikal",
+      "url": "/uk/brands/baikal"
+    },
+    {
+      "name": "Barnett Outdoor",
+      "slug": "barnett-outdoor",
+      "url": "/uk/brands/barnett-outdoor"
+    },
+    {
+      "name": "Beeman",
+      "slug": "beeman",
+      "url": "/uk/brands/beeman"
+    },
+    {
+      "name": "Benelli",
+      "slug": "benelli",
+      "url": "/uk/brands/benelli"
+    },
+    {
+      "name": "Black Hills",
+      "slug": "black-hills",
+      "url": "/uk/brands/black-hills"
+    },
+    {
+      "name": "BLACKHAWK",
+      "slug": "blackhawk",
+      "url": "/uk/brands/blackhawk"
+    },
+    {
+      "name": "Blaser",
+      "slug": "blaser",
+      "url": "/uk/brands/blaser"
+    },
+    {
+      "name": "Blaser Active Outfits",
+      "slug": "blaser-active-outfits",
+      "url": "/uk/brands/blaser-active-outfits"
+    },
+    {
+      "name": "BogGear",
+      "slug": "boggear",
+      "url": "/uk/brands/boggear"
+    },
+    {
+      "name": "Boker",
+      "slug": "boker",
+      "url": "/uk/brands/boker"
+    },
+    {
+      "name": "Bore Snake",
+      "slug": "bore-snake",
+      "url": "/uk/brands/bore-snake"
+    },
+    {
+      "name": "Bore Tech",
+      "slug": "bore-tech",
+      "url": "/uk/brands/bore-tech"
+    },
+    {
+      "name": "Boyt",
+      "slug": "boyt",
+      "url": "/uk/brands/boyt"
+    },
+    {
+      "name": "Brocock",
+      "slug": "brocock",
+      "url": "/uk/brands/brocock"
+    },
+    {
+      "name": "Browning",
+      "slug": "browning",
+      "url": "/uk/brands/browning"
+    },
+    {
+      "name": "Browning Outdoors",
+      "slug": "browning-outdoors",
+      "url": "/uk/brands/browning-outdoors"
+    },
+    {
+      "name": "BSA",
+      "slug": "bsa",
+      "url": "/uk/brands/bsa"
+    },
+    {
+      "name": "Bushmaster",
+      "slug": "bushmaster",
+      "url": "/uk/brands/bushmaster"
+    },
+    {
+      "name": "Butler Creek",
+      "slug": "butler-creek",
+      "url": "/uk/brands/butler-creek"
+    },
+    {
+      "name": "CAA",
+      "slug": "caa",
+      "url": "/uk/brands/caa"
+    },
+    {
+      "name": "Caesar Guerini",
+      "slug": "caesar-guerini",
+      "url": "/uk/brands/caesar-guerini"
+    },
+    {
+      "name": "Castellani",
+      "slug": "castellani",
+      "url": "/uk/brands/castellani"
+    },
+    {
+      "name": "Chamonix",
+      "slug": "chamonix",
+      "url": "/uk/brands/chamonix"
+    },
+    {
+      "name": "Chevalier",
+      "slug": "chevalier",
+      "url": "/uk/brands/chevalier"
+    },
+    {
+      "name": "Chiruca",
+      "slug": "chiruca",
+      "url": "/uk/brands/chiruca"
+    },
+    {
+      "name": "Cobalt",
+      "slug": "cobalt",
+      "url": "/uk/brands/cobalt"
+    },
+    {
+      "name": "Cold Steel",
+      "slug": "cold-steel",
+      "url": "/uk/brands/cold-steel"
+    },
+    {
+      "name": "Colt Competition",
+      "slug": "colt-competition",
+      "url": "/uk/brands/colt-competition"
+    },
+    {
+      "name": "Cometa",
+      "slug": "cometa",
+      "url": "/uk/brands/cometa"
+    },
+    {
+      "name": "Condor",
+      "slug": "condor",
+      "url": "/uk/brands/condor"
+    },
+    {
+      "name": "D Dupleks",
+      "slug": "d-dupleks",
+      "url": "/uk/brands/d-dupleks"
+    },
+    {
+      "name": "Danner",
+      "slug": "danner",
+      "url": "/uk/brands/danner"
+    },
+    {
+      "name": "Dead Ringer",
+      "slug": "dead-ringer",
+      "url": "/uk/brands/dead-ringer"
+    },
+    {
+      "name": "Defcon 5",
+      "slug": "defcon-5",
+      "url": "/uk/brands/defcon-5"
+    },
+    {
+      "name": "Dewey",
+      "slug": "dewey",
+      "url": "/uk/brands/dewey"
+    },
+    {
+      "name": "Dipol",
+      "slug": "dipol",
+      "url": "/uk/brands/dipol"
+    },
+    {
+      "name": "Do-all outdoors",
+      "slug": "do-all-outdoors",
+      "url": "/uk/brands/do-all-outdoors"
+    },
+    {
+      "name": "Docter",
+      "slug": "docter",
+      "url": "/uk/brands/docter"
+    },
+    {
+      "name": "Dong In Optical",
+      "slug": "dong-in-optical",
+      "url": "/uk/brands/dong-in-optical"
+    },
+    {
+      "name": "DPMS",
+      "slug": "dpms",
+      "url": "/uk/brands/dpms"
+    },
+    {
+      "name": "E-Lander",
+      "slug": "e-lander",
+      "url": "/uk/brands/e-lander"
+    },
+    {
+      "name": "EAW (Apel)",
+      "slug": "eaw-apel",
+      "url": "/uk/brands/eaw-apel"
+    },
+    {
+      "name": "EKOL",
+      "slug": "ekol",
+      "url": "/uk/brands/ekol"
+    },
+    {
+      "name": "ELCAN",
+      "slug": "elcan",
+      "url": "/uk/brands/elcan"
+    },
+    {
+      "name": "Elless",
+      "slug": "elless",
+      "url": "/uk/brands/elless"
+    },
+    {
+      "name": "Euro PM",
+      "slug": "euro-pm",
+      "url": "/uk/brands/euro-pm"
+    },
+    {
+      "name": "FAB Defense",
+      "slug": "fab-defense",
+      "url": "/uk/brands/fab-defense"
+    },
+    {
+      "name": "Fabarm",
+      "slug": "fabarm",
+      "url": "/uk/brands/fabarm"
+    },
+    {
+      "name": "Fahrenheit",
+      "slug": "fahrenheit",
+      "url": "/uk/brands/fahrenheit"
+    },
+    {
+      "name": "Fenix",
+      "slug": "fenix",
+      "url": "/uk/brands/fenix"
+    },
+    {
+      "name": "FIERY DEER",
+      "slug": "fiery-deer",
+      "url": "/uk/brands/fiery-deer"
+    },
+    {
+      "name": "Fobus",
+      "slug": "fobus",
+      "url": "/uk/brands/fobus"
+    },
+    {
+      "name": "Fox",
+      "slug": "fox",
+      "url": "/uk/brands/fox"
+    },
+    {
+      "name": "GFM",
+      "slug": "gfm",
+      "url": "/uk/brands/gfm"
+    },
+    {
+      "name": "GIRSAN",
+      "slug": "girsan",
+      "url": "/uk/brands/girsan"
+    },
+    {
+      "name": "GoodFellow",
+      "slug": "goodfellow",
+      "url": "/uk/brands/goodfellow"
+    },
+    {
+      "name": "GrovTec",
+      "slug": "grovtec",
+      "url": "/uk/brands/grovtec"
+    },
+    {
+      "name": "GTI Equipment",
+      "slug": "gti-equipment",
+      "url": "/uk/brands/gti-equipment"
+    },
+    {
+      "name": "GUIDE",
+      "slug": "guide",
+      "url": "/uk/brands/guide"
+    },
+    {
+      "name": "H&N",
+      "slug": "h-n",
+      "url": "/uk/brands/h-n"
+    },
+    {
+      "name": "HAENEL",
+      "slug": "haenel",
+      "url": "/uk/brands/haenel"
+    },
+    {
+      "name": "Hallyard",
+      "slug": "hallyard",
+      "url": "/uk/brands/hallyard"
+    },
+    {
+      "name": "Harkila",
+      "slug": "harkila",
+      "url": "/uk/brands/harkila"
+    },
+    {
+      "name": "Hatsan",
+      "slug": "hatsan",
+      "url": "/uk/brands/hatsan"
+    },
+    {
+      "name": "Hawke",
+      "slug": "hawke",
+      "url": "/uk/brands/hawke"
+    },
+    {
+      "name": "Helle",
+      "slug": "helle",
+      "url": "/uk/brands/helle"
+    },
+    {
+      "name": "Henneberger",
+      "slug": "henneberger",
+      "url": "/uk/brands/henneberger"
+    },
+    {
+      "name": "Hiviz",
+      "slug": "hiviz",
+      "url": "/uk/brands/hiviz"
+    },
+    {
+      "name": "Hodgdon",
+      "slug": "hodgdon",
+      "url": "/uk/brands/hodgdon"
+    },
+    {
+      "name": "Hogue",
+      "slug": "hogue",
+      "url": "/uk/brands/hogue"
+    },
+    {
+      "name": "Hornady",
+      "slug": "hornady",
+      "url": "/uk/brands/hornady"
+    },
+    {
+      "name": "Howa",
+      "slug": "howa",
+      "url": "/uk/brands/howa"
+    },
+    {
+      "name": "Hunting Birdland",
+      "slug": "hunting-birdland",
+      "url": "/uk/brands/hunting-birdland"
+    },
+    {
+      "name": "Hylon",
+      "slug": "hylon",
+      "url": "/uk/brands/hylon"
+    },
+    {
+      "name": "IMR",
+      "slug": "imr",
+      "url": "/uk/brands/imr"
+    },
+    {
+      "name": "ISSC Handels GmbH",
+      "slug": "issc-handels-gmbh",
+      "url": "/uk/brands/issc-handels-gmbh"
+    },
+    {
+      "name": "Jagerschmid",
+      "slug": "jagerschmid",
+      "url": "/uk/brands/jagerschmid"
+    },
+    {
+      "name": "John Molloy",
+      "slug": "john-molloy",
+      "url": "/uk/brands/john-molloy"
+    },
+    {
+      "name": "JSB",
+      "slug": "jsb",
+      "url": "/uk/brands/jsb"
+    },
+    {
+      "name": "KAI",
+      "slug": "kai",
+      "url": "/uk/brands/kai"
+    },
+    {
+      "name": "Kestrel",
+      "slug": "kestrel",
+      "url": "/uk/brands/kestrel"
+    },
+    {
+      "name": "Klever",
+      "slug": "klever",
+      "url": "/uk/brands/klever"
+    },
+    {
+      "name": "Kovohute",
+      "slug": "kovohute",
+      "url": "/uk/brands/kovohute"
+    },
+    {
+      "name": "Kral",
+      "slug": "kral",
+      "url": "/uk/brands/kral"
+    },
+    {
+      "name": "Kriss",
+      "slug": "kriss",
+      "url": "/uk/brands/kriss"
+    },
+    {
+      "name": "KWC",
+      "slug": "kwc",
+      "url": "/uk/brands/kwc"
+    },
+    {
+      "name": "LaCrosse",
+      "slug": "lacrosse",
+      "url": "/uk/brands/lacrosse"
+    },
+    {
+      "name": "Lansky",
+      "slug": "lansky",
+      "url": "/uk/brands/lansky"
+    },
+    {
+      "name": "Laser Genetics",
+      "slug": "laser-genetics",
+      "url": "/uk/brands/laser-genetics"
+    },
+    {
+      "name": "Leapers",
+      "slug": "leapers",
+      "url": "/uk/brands/leapers"
+    },
+    {
+      "name": "Leatherman",
+      "slug": "leatherman",
+      "url": "/uk/brands/leatherman"
+    },
+    {
+      "name": "LeChameau",
+      "slug": "lechameau",
+      "url": "/uk/brands/lechameau"
+    },
+    {
+      "name": "Les Appeaux",
+      "slug": "les-appeaux",
+      "url": "/uk/brands/les-appeaux"
+    },
+    {
+      "name": "Lynx",
+      "slug": "lynx",
+      "url": "/uk/brands/lynx"
+    },
+    {
+      "name": "Magpul",
+      "slug": "magpul",
+      "url": "/uk/brands/magpul"
+    },
+    {
+      "name": "MAK",
+      "slug": "mak",
+      "url": "/uk/brands/mak"
+    },
+    {
+      "name": "Man Kung",
+      "slug": "man-kung",
+      "url": "/uk/brands/man-kung"
+    },
+    {
+      "name": "March",
+      "slug": "march",
+      "url": "/uk/brands/march"
+    },
+    {
+      "name": "Marksman",
+      "slug": "marksman",
+      "url": "/uk/brands/marksman"
+    },
+    {
+      "name": "Marlin",
+      "slug": "marlin",
+      "url": "/uk/brands/marlin"
+    },
+    {
+      "name": "Master Safes",
+      "slug": "master-safes",
+      "url": "/uk/brands/master-safes"
+    },
+    {
+      "name": "MAVERICK",
+      "slug": "maverick",
+      "url": "/uk/brands/maverick"
+    },
+    {
+      "name": "ME",
+      "slug": "me",
+      "url": "/uk/brands/me"
+    },
+    {
+      "name": "MEGAline",
+      "slug": "megaline",
+      "url": "/uk/brands/megaline"
+    },
+    {
+      "name": "Merkel",
+      "slug": "merkel",
+      "url": "/uk/brands/merkel"
+    },
+    {
+      "name": "Mesko",
+      "slug": "mesko",
+      "url": "/uk/brands/mesko"
+    },
+    {
+      "name": "Milfoam",
+      "slug": "milfoam",
+      "url": "/uk/brands/milfoam"
+    },
+    {
+      "name": "MKE",
+      "slug": "mke",
+      "url": "/uk/brands/mke"
+    },
+    {
+      "name": "Monte Sport",
+      "slug": "monte-sport",
+      "url": "/uk/brands/monte-sport"
+    },
+    {
+      "name": "Morakniv",
+      "slug": "morakniv",
+      "url": "/uk/brands/morakniv"
+    },
+    {
+      "name": "MOSSBERG",
+      "slug": "mossberg",
+      "url": "/uk/brands/mossberg"
+    },
+    {
+      "name": "MSA",
+      "slug": "msa",
+      "url": "/uk/brands/msa"
+    },
+    {
+      "name": "MTM",
+      "slug": "mtm",
+      "url": "/uk/brands/mtm"
+    },
+    {
+      "name": "Nasta",
+      "slug": "nasta",
+      "url": "/uk/brands/nasta"
+    },
+    {
+      "name": "Nexus",
+      "slug": "nexus",
+      "url": "/uk/brands/nexus"
+    },
+    {
+      "name": "Nikko Stirling",
+      "slug": "nikko-stirling",
+      "url": "/uk/brands/nikko-stirling"
+    },
+    {
+      "name": "Nikon",
+      "slug": "nikon",
+      "url": "/uk/brands/nikon"
+    },
+    {
+      "name": "Ningbo",
+      "slug": "ningbo",
+      "url": "/uk/brands/ningbo"
+    },
+    {
+      "name": "Nitecore",
+      "slug": "nitecore",
+      "url": "/uk/brands/nitecore"
+    },
+    {
+      "name": "Norica",
+      "slug": "norica",
+      "url": "/uk/brands/norica"
+    },
+    {
+      "name": "NORINCO",
+      "slug": "norinco",
+      "url": "/uk/brands/norinco"
+    },
+    {
+      "name": "North Eastern Arms",
+      "slug": "north-eastern-arms",
+      "url": "/uk/brands/north-eastern-arms"
+    },
+    {
+      "name": "Olight",
+      "slug": "olight",
+      "url": "/uk/brands/olight"
+    },
+    {
+      "name": "Opinel",
+      "slug": "opinel",
+      "url": "/uk/brands/opinel"
+    },
+    {
+      "name": "OPTIX",
+      "slug": "optix",
+      "url": "/uk/brands/optix"
+    },
+    {
+      "name": "Orbis",
+      "slug": "orbis",
+      "url": "/uk/brands/orbis"
+    },
+    {
+      "name": "Ozkan Arms",
+      "slug": "ozkan-arms",
+      "url": "/uk/brands/ozkan-arms"
+    },
+    {
+      "name": "Panasonic",
+      "slug": "panasonic",
+      "url": "/uk/brands/panasonic"
+    },
+    {
+      "name": "PARTNER",
+      "slug": "partner",
+      "url": "/uk/brands/partner"
+    },
+    {
+      "name": "Peltor",
+      "slug": "peltor",
+      "url": "/uk/brands/peltor"
+    },
+    {
+      "name": "Pentax",
+      "slug": "pentax",
+      "url": "/uk/brands/pentax"
+    },
+    {
+      "name": "Phase 5",
+      "slug": "phase-5",
+      "url": "/uk/brands/phase-5"
+    },
+    {
+      "name": "Pietta",
+      "slug": "pietta",
+      "url": "/uk/brands/pietta"
+    },
+    {
+      "name": "POF-USA",
+      "slug": "pof-usa",
+      "url": "/uk/brands/pof-usa"
+    },
+    {
+      "name": "Primavera",
+      "slug": "primavera",
+      "url": "/uk/brands/primavera"
+    },
+    {
+      "name": "Pro Line",
+      "slug": "pro-line",
+      "url": "/uk/brands/pro-line"
+    },
+    {
+      "name": "PROFITEX",
+      "slug": "profitex",
+      "url": "/uk/brands/profitex"
+    },
+    {
+      "name": "PROMAG",
+      "slug": "promag",
+      "url": "/uk/brands/promag"
+    },
+    {
+      "name": "Propper",
+      "slug": "propper",
+      "url": "/uk/brands/propper"
+    },
+    {
+      "name": "Radical Firearms",
+      "slug": "radical-firearms",
+      "url": "/uk/brands/radical-firearms"
+    },
+    {
+      "name": "Raptor",
+      "slug": "raptor",
+      "url": "/uk/brands/raptor"
+    },
+    {
+      "name": "Recknagel",
+      "slug": "recknagel",
+      "url": "/uk/brands/recknagel"
+    },
+    {
+      "name": "Remington",
+      "slug": "remington",
+      "url": "/uk/brands/remington"
+    },
+    {
+      "name": "Retay",
+      "slug": "retay",
+      "url": "/uk/brands/retay"
+    },
+    {
+      "name": "RIO",
+      "slug": "rio",
+      "url": "/uk/brands/rio"
+    },
+    {
+      "name": "Risam Sharpeners",
+      "slug": "risam-sharpeners",
+      "url": "/uk/brands/risam-sharpeners"
+    },
+    {
+      "name": "Riserva",
+      "slug": "riserva",
+      "url": "/uk/brands/riserva"
+    },
+    {
+      "name": "Riversedge",
+      "slug": "riversedge",
+      "url": "/uk/brands/riversedge"
+    },
+    {
+      "name": "Roessler",
+      "slug": "roessler",
+      "url": "/uk/brands/roessler"
+    },
+    {
+      "name": "Rongland",
+      "slug": "rongland",
+      "url": "/uk/brands/rongland"
+    },
+    {
+      "name": "RSS",
+      "slug": "rss",
+      "url": "/uk/brands/rss"
+    },
+    {
+      "name": "RUAG",
+      "slug": "ruag",
+      "url": "/uk/brands/ruag"
+    },
+    {
+      "name": "RUGER",
+      "slug": "ruger",
+      "url": "/uk/brands/ruger"
+    },
+    {
+      "name": "Safari",
+      "slug": "safari",
+      "url": "/uk/brands/safari"
+    },
+    {
+      "name": "SAS",
+      "slug": "sas",
+      "url": "/uk/brands/sas"
+    },
+    {
+      "name": "SAT co LTD",
+      "slug": "sat-co-ltd",
+      "url": "/uk/brands/sat-co-ltd"
+    },
+    {
+      "name": "Sauer",
+      "slug": "sauer",
+      "url": "/uk/brands/sauer"
+    },
+    {
+      "name": "Sauvestre",
+      "slug": "sauvestre",
+      "url": "/uk/brands/sauvestre"
+    },
+    {
+      "name": "Savage",
+      "slug": "savage",
+      "url": "/uk/brands/savage"
+    },
+    {
+      "name": "SC LTD",
+      "slug": "sc-ltd",
+      "url": "/uk/brands/sc-ltd"
+    },
+    {
+      "name": "Seeland",
+      "slug": "seeland",
+      "url": "/uk/brands/seeland"
+    },
+    {
+      "name": "Sellier & Bellot",
+      "slug": "sellier-bellot",
+      "url": "/uk/brands/sellier-bellot"
+    },
+    {
+      "name": "Shannon",
+      "slug": "shannon",
+      "url": "/uk/brands/shannon"
+    },
+    {
+      "name": "Shanghai",
+      "slug": "shanghai",
+      "url": "/uk/brands/shanghai"
+    },
+    {
+      "name": "Shield",
+      "slug": "shield",
+      "url": "/uk/brands/shield"
+    },
+    {
+      "name": "Shooters Choice",
+      "slug": "shooters-choice",
+      "url": "/uk/brands/shooters-choice"
+    },
+    {
+      "name": "Sitka Gear",
+      "slug": "sitka-gear",
+      "url": "/uk/brands/sitka-gear"
+    },
+    {
+      "name": "SK",
+      "slug": "sk",
+      "url": "/uk/brands/sk"
+    },
+    {
+      "name": "SKIF",
+      "slug": "skif",
+      "url": "/uk/brands/skif"
+    },
+    {
+      "name": "Skif Tac",
+      "slug": "skif-tac",
+      "url": "/uk/brands/skif-tac"
+    },
+    {
+      "name": "Smith's",
+      "slug": "smith-s",
+      "url": "/uk/brands/smith-s"
+    },
+    {
+      "name": "Snugpak",
+      "slug": "snugpak",
+      "url": "/uk/brands/snugpak"
+    },
+    {
+      "name": "SOG",
+      "slug": "sog",
+      "url": "/uk/brands/sog"
+    },
+    {
+      "name": "Sordin",
+      "slug": "sordin",
+      "url": "/uk/brands/sordin"
+    },
+    {
+      "name": "Soshine",
+      "slug": "soshine",
+      "url": "/uk/brands/soshine"
+    },
+    {
+      "name": "SportChief",
+      "slug": "sportchief",
+      "url": "/uk/brands/sportchief"
+    },
+    {
+      "name": "Springfield Armory",
+      "slug": "springfield-armory",
+      "url": "/uk/brands/springfield-armory"
+    },
+    {
+      "name": "Spyderco",
+      "slug": "spyderco",
+      "url": "/uk/brands/spyderco"
+    },
+    {
+      "name": "STALKER",
+      "slug": "stalker",
+      "url": "/uk/brands/stalker"
+    },
+    {
+      "name": "Steyr Mannlicher",
+      "slug": "steyr-mannlicher",
+      "url": "/uk/brands/steyr-mannlicher"
+    },
+    {
+      "name": "STS",
+      "slug": "sts",
+      "url": "/uk/brands/sts"
+    },
+    {
+      "name": "SureFire",
+      "slug": "surefire",
+      "url": "/uk/brands/surefire"
+    },
+    {
+      "name": "Swiss Eye",
+      "slug": "swiss-eye",
+      "url": "/uk/brands/swiss-eye"
+    },
+    {
+      "name": "Tapco",
+      "slug": "tapco",
+      "url": "/uk/brands/tapco"
+    },
+    {
+      "name": "Taurus",
+      "slug": "taurus",
+      "url": "/uk/brands/taurus"
+    },
+    {
+      "name": "Thermofunction",
+      "slug": "thermofunction",
+      "url": "/uk/brands/thermofunction"
+    },
+    {
+      "name": "Thermowave",
+      "slug": "thermowave",
+      "url": "/uk/brands/thermowave"
+    },
+    {
+      "name": "TipTop",
+      "slug": "tiptop",
+      "url": "/uk/brands/tiptop"
+    },
+    {
+      "name": "Tudors",
+      "slug": "tudors",
+      "url": "/uk/brands/tudors"
+    },
+    {
+      "name": "TulAmmo",
+      "slug": "tulammo",
+      "url": "/uk/brands/tulammo"
+    },
+    {
+      "name": "Typhoon",
+      "slug": "typhoon",
+      "url": "/uk/brands/typhoon"
+    },
+    {
+      "name": "Under Armour",
+      "slug": "under-armour",
+      "url": "/uk/brands/under-armour"
+    },
+    {
+      "name": "Unisport",
+      "slug": "unisport",
+      "url": "/uk/brands/unisport"
+    },
+    {
+      "name": "UTAS",
+      "slug": "utas",
+      "url": "/uk/brands/utas"
+    },
+    {
+      "name": "UZI",
+      "slug": "uzi",
+      "url": "/uk/brands/uzi"
+    },
+    {
+      "name": "UZKON",
+      "slug": "uzkon",
+      "url": "/uk/brands/uzkon"
+    },
+    {
+      "name": "Warne",
+      "slug": "warne",
+      "url": "/uk/brands/warne"
+    },
+    {
+      "name": "Webley",
+      "slug": "webley",
+      "url": "/uk/brands/webley"
+    },
+    {
+      "name": "WEGU",
+      "slug": "wegu",
+      "url": "/uk/brands/wegu"
+    },
+    {
+      "name": "Whitewater",
+      "slug": "whitewater",
+      "url": "/uk/brands/whitewater"
+    },
+    {
+      "name": "Walkstool",
+      "slug": "walkstool",
+      "url": "/uk/brands/walkstool"
+    },
+    {
+      "name": "Winchester",
+      "slug": "winchester",
+      "url": "/uk/brands/winchester"
+    },
+    {
+      "name": "XD Precision",
+      "slug": "xd-precision",
+      "url": "/uk/brands/xd-precision"
+    },
+    {
+      "name": "Yatagan",
+      "slug": "yatagan",
+      "url": "/uk/brands/yatagan"
+    },
+    {
+      "name": "Zala Arms",
+      "slug": "zala-arms",
+      "url": "/uk/brands/zala-arms"
+    },
+    {
+      "name": "Zbroyar",
+      "slug": "zbroyar",
+      "url": "/uk/brands/zbroyar"
+    },
+    {
+      "name": "Zeiss",
+      "slug": "zeiss",
+      "url": "/uk/brands/zeiss"
+    },
+    {
+      "name": "ZOJIRUSHI",
+      "slug": "zojirushi",
+      "url": "/uk/brands/zojirushi"
+    },
+    {
+      "name": "Zoraki",
+      "slug": "zoraki",
+      "url": "/uk/brands/zoraki"
+    },
+    {
+      "name": "БПЗ",
+      "slug": "bpz",
+      "url": "/uk/brands/bpz"
+    },
+    {
+      "name": "В.Ч. А4558",
+      "slug": "v-c-a4558",
+      "url": "/uk/brands/v-c-a4558"
+    },
+    {
+      "name": "Вій",
+      "slug": "vij",
+      "url": "/uk/brands/vij"
+    },
+    {
+      "name": "ИБИС",
+      "slug": "ibis",
+      "url": "/uk/brands/ibis"
+    },
+    {
+      "name": "Маяк",
+      "slug": "maak",
+      "url": "/uk/brands/maak"
+    },
+    {
+      "name": "Поліграфіст-3",
+      "slug": "poligrafist-3",
+      "url": "/uk/brands/poligrafist-3"
+    },
+    {
+      "name": "СЕМ",
+      "slug": "sem",
+      "url": "/uk/brands/sem"
+    },
+    {
+      "name": "ТАХО",
+      "slug": "taho",
+      "url": "/uk/brands/taho"
+    },
+    {
+      "name": "Форт",
+      "slug": "fort",
+      "url": "/uk/brands/fort"
+    },
+    {
+      "name": "Фобос",
+      "slug": "fobos",
+      "url": "/uk/brands/fobos"
+    },
+    {
+      "name": "ХАНТЕР АРМС",
+      "slug": "hanter-arms",
+      "url": "/uk/brands/hanter-arms"
+    },
+    {
+      "name": "ЧП Конанчук",
+      "slug": "cp-konancuk",
+      "url": "/uk/brands/cp-konancuk"
+    },
+    {
+      "name": "Шарова молнія",
+      "slug": "sarovaa-molnia",
+      "url": "/uk/brands/sarovaa-molnia"
+    },
+    {
+      "name": "Шершень",
+      "slug": "sersen",
+      "url": "/uk/brands/sersen"
+    },
+    {
+      "name": "Шмайсер",
+      "slug": "smajser",
+      "url": "/uk/brands/smajser"
+    },
+    {
+      "name": "Эколог",
+      "slug": "ekolog",
+      "url": "/uk/brands/ekolog"
+    },
+    {
+      "name": "Эрма",
+      "slug": "erma",
+      "url": "/uk/brands/erma"
+    }
+  ]
+}
